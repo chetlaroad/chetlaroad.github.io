@@ -7,7 +7,8 @@ A single-page website for the sale of 7/2 Chetla Road, Kolkata 700027.
 | File | What it is |
 |---|---|
 | `index.html` | The whole website: text, drawings, styles and the enquiry form |
-| `og-image.png` | The preview picture shown when the link is shared on WhatsApp, Facebook, LinkedIn or X |
+| `hero.jpg` | The opening photograph of the arched doorways and iron gate |
+| `og-image.jpg` | The preview picture shown when the link is shared on WhatsApp, Facebook, LinkedIn or X |
 | `favicon.svg` | The small "7/2" icon shown in the browser tab |
 | `README.md` | These instructions (not shown on the site) |
 
@@ -16,7 +17,7 @@ Fonts (Manrope and Noto Sans Bengali) load from Google Fonts, so nothing else ne
 ## Put it on GitHub Pages
 
 1. Sign in at github.com and click **New repository**. Give it a name, for example `chetla-road`. On a free GitHub account the repository must be **Public** for GitHub Pages to work.
-2. In the new repository, click **Add file → Upload files**, drag in `index.html`, `og-image.png`, `favicon.svg` and `README.md`, and click **Commit changes**. Keep the files at the top level, not inside a folder.
+2. In the new repository, click **Add file → Upload files**, drag in `index.html`, `hero.jpg`, `og-image.jpg`, `favicon.svg` and `README.md`, and click **Commit changes**. Keep the files at the top level, not inside a folder.
 3. Go to **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose the branch **main** and the folder **/ (root)**, and click **Save**.
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/chetla-road/` (with your own username and repository name). The address also appears at the top of the Pages settings.
 
@@ -25,13 +26,13 @@ Fonts (Manrope and Noto Sans Bengali) load from Google Fonts, so nothing else ne
 **Link previews.** WhatsApp and Facebook need the full address of the preview picture. In `index.html`, change
 
 ```html
-<meta property="og:image" content="og-image.png">
+<meta property="og:image" content="og-image.jpg">
 ```
 
 to the full address, for example
 
 ```html
-<meta property="og:image" content="https://YOUR-USERNAME.github.io/chetla-road/og-image.png">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/chetla-road/og-image.jpg">
 ```
 
 **Your own domain (optional).** If you buy a domain such as `72chetlaroad.in`, add it under **Settings → Pages → Custom domain** and follow GitHub's instructions for the DNS records.

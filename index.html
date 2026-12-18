@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="7/2 Chetla Road · Ten kottahs by the old Ganga">
 <meta property="og:description" content="Ten kottahs (7,387 sq ft) of land on Chetla Road, South Kolkata, beside Alipore. One undivided parcel offered whole by the owners. Offers invited.">
-<meta property="og:image" content="og-image.png">
+<meta property="og:image" content="og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,12 +74,39 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </header>
 
 <style>
-.hgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
-.kick{font-size:17px;color:var(--onm);margin-bottom:16px}
-.hero h1{font-size:clamp(38px,5vw,52px);max-width:14ch;color:#fff}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-#iso{display:block;width:100%;height:auto}
-.ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin:clamp(20px,3vw,40px) 0 0;border-top:1px solid rgba(255,255,255,.2)}
+.hero{position:relative;min-height:min(92vh,880px);display:flex;align-items:flex-end;background:#17262b;color:#fff;overflow:hidden;padding:0 max(5vw,16px)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 45%;animation:kb 2.6s cubic-bezier(.2,.7,.2,1) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,34,39,.94) 0%,rgba(20,34,39,.8) 34%,rgba(20,34,39,.25) 64%,rgba(20,34,39,0) 100%),linear-gradient(0deg,rgba(20,34,39,.8) 0%,rgba(20,34,39,0) 36%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(72px,10vw,140px) clamp(48px,7vw,96px)}
+.hcopy{max-width:600px;animation:up 1.1s .3s cubic-bezier(.2,.7,.2,1) both}
+.kick{font-size:15px;font-weight:700;color:var(--hg);margin-bottom:18px}
+.hero h1{font-size:clamp(40px,5.4vw,60px);line-height:1.04;color:#fff;max-width:13ch}
+.hero .lede{color:#dce4e0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .note{color:#c9d5d1}
+.hcap{position:absolute;z-index:1;right:max(5vw,16px);bottom:20px;font-size:13px;color:rgba(255,255,255,.8);text-align:right;max-width:38ch;margin:0}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.hero{min-height:auto}.hero .bg{object-position:72% 40%}.hero::after{background:linear-gradient(0deg,rgba(20,34,39,.97) 0%,rgba(20,34,39,.88) 52%,rgba(20,34,39,.3) 86%,rgba(20,34,39,.15) 100%)}.hero .wrap{padding-top:320px}.hcap{display:none}}
+</style>
+<section class="hero" id="top">
+  <img class="bg" src="hero.jpg" alt="Lime-washed arches, green-painted doors and a spear-headed iron gate at 7/2 Chetla Road" width="1687" height="1141" fetchpriority="high">
+  <div class="wrap">
+    <div class="hcopy">
+        <p class="kick">For sale by the owners · Chetla, South Kolkata 700027</p>
+        <h1>Ten kottahs on Chetla Road, by the old Ganga</h1>
+        <p class="lede">One undivided parcel of land beside Alipore, across the water from Kalighat, in a city of bridges, festivals and ideas. Keep a piece of the old godown or clear it, and build homes, offices, a gallery or a school. Offered whole, for outright purchase.</p>
+        <div class="ctas"><a class="btn" href="#offer">Register interest</a><a class="btn ghost" href="#uses">See what it could become</a></div>
+        <p class="note" style="margin-top:14px;font-size:15px">Or write to <a href="mailto:ayobi.bru@gmail.com" style="color:#fff;font-weight:700">ayobi.bru@gmail.com</a></p>
+    </div>
+  </div>
+  <p class="hcap">7/2 Chetla Road today: lime-washed arches, green doors and a spear-headed iron gate</p>
+</section>
+
+<style>
+.ggrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.glance h2{color:#fff}
+.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin:22px 0 0;border-top:1px solid rgba(255,255,255,.2)}
 .ledger>div{padding:16px 0 0}
 .ledger dt{color:var(--onm);font-size:15px;margin-bottom:6px}.ledger dd{margin:0;line-height:1.4}
 .big{font-size:clamp(30px,3.2vw,42px);line-height:1;color:#fff;margin-right:6px}
@@ -87,28 +114,23 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 .units{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
 .units button{font:16px Manrope,system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:rgba(255,255,255,.1);color:var(--on);cursor:pointer}
 .units button[aria-pressed=true]{background:var(--hg);color:#1b2a30}
-@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.ledger{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+#iso{display:block;width:100%;height:auto}
+@media(max-width:900px){.ggrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:460px){.ledger{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="deep band hero" id="top">
-  <div class="wrap">
-    <div class="hgrid">
-      <div>
-        <p class="kick">For sale by the owners · Chetla, South Kolkata 700027</p>
-        <h1>Ten kottahs on Chetla Road, by the old Ganga</h1>
-        <p class="lede">One undivided parcel of land beside Alipore, across the water from Kalighat, in a city of bridges, festivals and ideas. Keep a piece of the old godown or clear it, and build homes, offices, a gallery or a school. Offered whole, for outright purchase.</p>
-        <div class="ctas"><a class="btn" href="#offer">Register interest</a><a class="btn ghost" href="#uses">See what it could become</a></div>
-        <p class="note" style="margin-top:14px;font-size:15px">Or write to <a href="mailto:ayobi.bru@gmail.com" style="color:#fff;font-weight:700">ayobi.bru@gmail.com</a></p>
-      </div>
-      <svg id="iso" viewBox="60 20 1120 680" role="img" aria-labelledby="isoT"><title id="isoT">Illustration: the plot at 7/2 Chetla Road drawn in 3D as one parcel of land, with an indicative building envelope, the five-storey building next door, street trees and a yellow taxi on Chetla Road</title><g id="isoG"></g></svg>
-    </div>
-    <dl class="ledger">
+<section class="deep band glance" id="glance">
+  <div class="wrap ggrid">
+    <div>
+      <h2>One parcel, at a glance</h2>
+      <dl class="ledger">
       <div><dt>Land</dt><dd><span class="big num" id="areaN">7,387</span> <span id="areaL">sq ft</span>
         <div class="units" id="units" role="group" aria-label="Area units"><button type="button" data-u="ft" aria-pressed="true">sq ft</button><button type="button" data-u="m" aria-pressed="false">sq m</button><button type="button" data-u="k" aria-pressed="false">kottah</button></div></dd></div>
       <div><dt>Frontage</dt><dd><span class="big num">70.6</span> ft <span class="sub">· about 21.5 m on Chetla Road</span></dd></div>
       <div><dt>Today</dt><dd>One parcel. The old godown buildings on it can be cleared. Currently occupied.</dd></div>
       <div><dt>Terms</dt><dd>The whole parcel, outright. No asking price: offers are invited.</dd></div>
     </dl>
+    </div>
+    <svg id="iso" viewBox="60 20 1120 680" role="img" aria-labelledby="isoT"><title id="isoT">Illustration: the plot at 7/2 Chetla Road drawn in 3D as one parcel of land, with an indicative building envelope, the five-storey building next door, street trees and a yellow taxi on Chetla Road</title><g id="isoG"></g></svg>
   </div>
 </section>
 
