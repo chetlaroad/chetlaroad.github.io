@@ -15,7 +15,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Palette: Harvest Gold #E1A36F, Calico #DEC484, Hampton #E2D8A5, Sea Nymph #6F9F9C, Smalt Blue #577E89; deep tones are darkened Smalt Blue */
 :root{color-scheme:light dark;--bg:light-dark(#f5f0dc,#131e22);--ink:light-dark(#1f3138,#ece5c6);--mute:light-dark(#4d6168,#a7b8b7);--line:light-dark(#d8cea4,#2a3b42);--card:light-dark(#fbf8ec,#1a282d);--em:light-dark(#3d6571,#E1A36F);--hg:#E1A36F;--ca:#DEC484;--ha:#E2D8A5;--sn:#6F9F9C;--sb:#577E89;--deep:#243a42;--on:#efe8cb;--onm:#b8cbc8}
@@ -25,6 +25,8 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.025em;margin:0 0 .45em}
 h3{font-weight:650;letter-spacing:-.015em}
+svg.hd text:not([lang=bn]),svg.hd text.num,#plan.hd .num{font-family:Kalam,"Segoe Print","Bradley Hand",cursive!important;letter-spacing:0}.skp svg[viewBox]:not(.hd):not(.logo){opacity:0}svg[viewBox]{transition:opacity .5s}
+.bk{font:600 clamp(16px,1.5vw,19px)/1.35 "Noto Sans Bengali",Manrope,sans-serif!important;color:var(--em);margin:0 0 10px;letter-spacing:0}.deep .bk{color:var(--hg)}.famband .bk{color:#243a42}
 [lang=bn]{font-family:"Noto Sans Bengali",Manrope,sans-serif!important;letter-spacing:0}
 h2{font-size:clamp(32px,4.2vw,52px);max-width:22ch}h3{font-size:clamp(21px,2vw,25px);line-height:1.15}
 p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
@@ -83,6 +85,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(72px,10vw,140px) clamp(48px,7vw,96px)}
 .hcopy{max-width:600px;animation:up 1.1s .3s cubic-bezier(.2,.7,.2,1) both}
 .kick{font-size:15px;font-weight:700;color:var(--hg);margin-bottom:18px}
+.hbn{font:600 clamp(18px,1.9vw,23px)/1.3 "Noto Sans Bengali",Manrope,sans-serif!important;color:#f3e7c4;margin:0 0 6px;letter-spacing:0}
 .hero h1{font-size:clamp(40px,5.4vw,60px);line-height:1.04;color:#fff;max-width:13ch}
 .hero .lede{color:#dce4e0}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -96,6 +99,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
   <img class="bg" src="hero.jpg" alt="Lime-washed arches, green-painted doors and a spear-headed iron gate at 7/2 Chetla Road" width="1687" height="1141" fetchpriority="high">
   <div class="wrap">
     <div class="hcopy">
+        <p class="hbn" lang="bn">চেতলা রোডে দশ কাঠা জমি বিক্রয়</p>
         <p class="kick">For sale by the owners · Chetla, South Kolkata 700027</p>
         <h1>Ten kottahs on Chetla Road, by the old Ganga</h1>
         <p class="lede">One undivided parcel of land beside Alipore, across the water from Kalighat, in a city of bridges, festivals and ideas. Keep a piece of the old godown or clear it, and build homes, offices, a gallery or a school. Offered whole, for outright purchase.</p>
@@ -132,7 +136,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 <section class="deep band glance" id="glance">
   <div class="wrap ggrid">
     <div>
-      <h2>One parcel, at a glance</h2>
+      <p class="bk" lang="bn">এক নজরে</p><h2>One parcel, at a glance</h2>
       <dl class="ledger">
       <div><dt>Land</dt><dd><span class="big num" id="areaN">7,387</span> <span id="areaL">sq ft</span>
         <div class="units" id="units" role="group" aria-label="Area units"><button type="button" data-u="ft" aria-pressed="true">sq ft</button><button type="button" data-u="m" aria-pressed="false">sq m</button><button type="button" data-u="k" aria-pressed="false">kottah</button></div></dd></div>
@@ -157,7 +161,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </style>
 <section class="band facts" id="facts">
   <div class="wrap">
-    <h2>Four things you won't find on a listing</h2>
+    <p class="bk" lang="bn">চারটি অজানা কথা</p><h2>Four things you won't find on a listing</h2>
     <p class="lede">The survey, the compass and even the word for the building have more to tell than a listing does.</p>
     <ol>
       <li>
@@ -197,7 +201,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </style>
 <section class="band land" id="land">
   <div class="wrap">
-    <h2>One undivided parcel, ready to be redrawn</h2>
+    <p class="bk" lang="bn">একটি অখণ্ড জমি</p><h2>One undivided parcel, ready to be redrawn</h2>
     <p class="lede">The survey draws a single plot. The one-storey godown buildings and sheds on it today only reflect its past use: a buyer can adapt them, keep a fragment, or clear the site entirely.</p>
     <div class="lgrid">
       <div class="planbox">
@@ -222,7 +226,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <path class="rd" d="M40 855 860 894 860 1066 40 1064Z"/>
           <circle cx="418" cy="892" r="10" fill="#6F9F9C" stroke="#243a42" stroke-width="2"/><circle cx="588" cy="900" r="10" fill="#6F9F9C" stroke="#243a42" stroke-width="2"/>
           <text class="rt" x="476" y="930" text-anchor="middle" font-size="16">about 21.5 m of frontage</text>
-          <text class="rt" x="486" y="1000" text-anchor="middle" font-size="30" font-style="italic">Chetla Road</text>
+          <text class="rt" x="486" y="996" text-anchor="middle" font-size="30" font-style="italic">Chetla Road</text><text class="rt" lang="bn" x="486" y="1036" text-anchor="middle" font-size="24">চেতলা রোড</text>
           <path class="dm" d="M330 872V1064M324 1064H336M640 888V1066M634 1066H646"/>
           <text class="rt" x="340" y="1030" font-size="17">12.5 m</text><text class="rt" x="650" y="1030" font-size="17">11.6 m</text>
           <g class="nbt" font-size="17"><text x="250" y="1094" text-anchor="middle">83E/1</text><text x="250" y="1116" text-anchor="middle">2 storeys</text><text x="430" y="1094" text-anchor="middle">83D/1D</text><text x="430" y="1116" text-anchor="middle">5 storeys</text><text x="615" y="1094" text-anchor="middle">83D/1C</text><text x="615" y="1116" text-anchor="middle">3 storeys</text><text x="790" y="1094" text-anchor="middle">83D/1B</text><text x="790" y="1116" text-anchor="middle">3 storeys</text></g>
@@ -242,6 +246,54 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </section>
 
 <style>
+.sitebook h2{color:#fff}
+.sbgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(24px,3.5vw,48px);margin-top:40px;align-items:start}
+.sbgrid>figure:nth-child(2n){margin-top:clamp(0px,4vw,56px)}
+.sb{margin:0;position:relative;background:#f6f0dd;color:#1f3138;padding:12px 12px 16px;border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 14px 34px rgba(0,0,0,.32);transform:rotate(var(--r,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sb:hover,.sb:focus-within{transform:rotate(0deg)}
+.sb::before{content:"";position:absolute;top:-13px;left:50%;width:108px;height:28px;margin-left:-54px;background:rgba(222,196,132,.82);transform:rotate(var(--t,-3deg));box-shadow:0 1px 2px rgba(0,0,0,.12);z-index:2}
+.cmp{position:relative;aspect-ratio:1400/786;overflow:hidden;border-radius:2px;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#e9e1c6}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.cmp .dr{clip-path:inset(0 calc(100% - var(--p,62%)) 0 0)}
+.cmp .cl{position:absolute;top:0;bottom:0;left:var(--p,62%);width:2px;margin-left:-1px;background:#f6f0dd;box-shadow:0 0 0 1px rgba(36,58,66,.35)}
+.cmp .cl::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#f6f0dd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M16 13l-7 7 7 7M24 13l7 7-7 7' fill='none' stroke='%23243a42' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.cmp input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cmp:has(input:focus-visible){outline:3px solid var(--hg);outline-offset:3px}
+.sb figcaption{padding:12px 4px 0;font-size:15.5px;line-height:1.45;color:#4d6168}
+.hand{font-family:Kalam,"Segoe Print","Bradley Hand",cursive;font-weight:700;letter-spacing:0}
+.sb figcaption b{display:block;font-size:23px;line-height:1.15;color:#243a42;margin-bottom:2px}
+.sb figcaption b span{font:600 15px/1.3 "Noto Sans Bengali",Manrope,sans-serif;color:#577E89;margin-left:10px;vertical-align:2px}
+.sitebook .note{margin-top:34px}
+@media(max-width:760px){.sbgrid{grid-template-columns:minmax(0,1fr)}.sbgrid>figure:nth-child(2n){margin-top:0}.sb{--r:0deg!important}}
+</style>
+<section class="deep band sitebook" id="site">
+  <div class="wrap">
+    <p class="bk" lang="bn">আজ যেমন আছে</p>
+    <h2>The site today, from the sketchbook</h2>
+    <p class="lede">Four views of 7/2 Chetla Road as it stands: the street front, the side passage and the open yard behind the walls. Each is drawn in ink and watercolour from a photograph taken on site. Drag across a drawing to see the photograph.</p>
+    <div class="sbgrid">
+      <figure class="sb" style="--r:-1.4deg;--t:-4deg">
+        <div class="cmp"><img class="ph" src="site-a.jpg" alt="Photograph of the street front: mosaic panels, a yellow notice board, a street tree and a tall iron gate, with a hire truck parked in front" width="1400" height="786" loading="lazy" decoding="async"><img class="dr" src="sketch-a.jpg" alt="Ink and watercolour drawing of the same street front" width="1400" height="786" loading="lazy" decoding="async"><span class="cl"></span><input type="range" min="0" max="100" value="62" aria-label="The street front: slide between drawing and photograph"></div>
+        <figcaption><b class="hand">The street front <span lang="bn">রাস্তার ধারে</span></b>Flower and chevron mosaic panels, the notice board and the main iron gate on Chetla Road.</figcaption>
+      </figure>
+      <figure class="sb" style="--r:1.1deg;--t:3deg">
+        <div class="cmp"><img class="ph" src="site-b.jpg" alt="Photograph of the frontage further along: a collapsible shutter, chevron mosaic and the notice board above, with a motorcycle and a truck at the kerb" width="1400" height="786" loading="lazy" decoding="async"><img class="dr" src="sketch-b.jpg" alt="Ink and watercolour drawing of the same stretch of frontage" width="1400" height="786" loading="lazy" decoding="async"><span class="cl"></span><input type="range" min="0" max="100" value="62" aria-label="Along Chetla Road: slide between drawing and photograph"></div>
+        <figcaption><b class="hand">Along Chetla Road <span lang="bn">চেতলা রোড ধরে</span></b>The frontage runs on past a collapsible shutter, with street trees on the pavement in front.</figcaption>
+      </figure>
+      <figure class="sb" style="--r:0.9deg;--t:-2deg">
+        <div class="cmp"><img class="ph" src="site-c.jpg" alt="Photograph of a side passage running back from the road beside a long corrugated-sheet shed, with a small 7/2 Chetla Road sign and a flowering shrub" width="1400" height="786" loading="lazy" decoding="async"><img class="dr" src="sketch-c.jpg" alt="Ink and watercolour drawing of the same side passage" width="1400" height="786" loading="lazy" decoding="async"><span class="cl"></span><input type="range" min="0" max="100" value="62" aria-label="The side passage: slide between drawing and photograph"></div>
+        <figcaption><b class="hand">The side passage <span lang="bn">পাশের গলি</span></b>A small sign for 7/2 points down the passage, past the long corrugated sheds of the old godown.</figcaption>
+      </figure>
+      <figure class="sb" style="--r:-0.8deg;--t:4deg">
+        <div class="cmp"><img class="ph" src="site-d.jpg" alt="Photograph of an open paved yard enclosed by old brick walls, with timber posts and trees beyond" width="1400" height="786" loading="lazy" decoding="async"><img class="dr" src="sketch-d.jpg" alt="Ink and watercolour drawing of the same paved yard" width="1400" height="786" loading="lazy" decoding="async"><span class="cl"></span><input type="range" min="0" max="100" value="62" aria-label="Behind the walls: slide between drawing and photograph"></div>
+        <figcaption><b class="hand">Behind the walls <span lang="bn">পাঁচিলের ভেতরে</span></b>An open paved yard inside, with old timber posts and brick boundary walls.</figcaption>
+      </figure>
+    </div>
+    <p class="note">Names and numbers on signs and vehicles have been removed from the photographs.</p>
+  </div>
+</section>
+
+<style>
 .uses{background:light-dark(#E2D8A5,#1a282d)}
 .ugrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,30px);margin-top:36px}
 .use{display:flex;flex-direction:column;background:var(--card);border-radius:6px;overflow:hidden}
@@ -256,24 +308,24 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </style>
 <section class="band uses" id="uses">
   <div class="wrap">
-    <h2>One parcel, many futures</h2>
+    <p class="bk" lang="bn">এক জমি, অনেক সম্ভাবনা</p><h2>One parcel, many futures</h2>
     <p class="lede">Kolkata sets floor area by the average width of the road along a plot. Chetla Road measures 12.5 m and 11.6 m at the two ends of this frontage, inside the band above 9 m and up to 15 m, where the KMC Building Rules, 2009 give these starting points.</p>
     <div class="ugrid">
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="res" role="img" aria-label="Illustration of an apartment building with balconies and a roof garden"></svg><div class="ub"><h3>Garden residences</h3><p>Apartments around a planted courtyard, with Alipore's leafy streets next door.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="res" role="img" aria-label="Illustration of an apartment building with balconies and a roof garden"></svg><div class="ub"><h3>Garden residences</h3><p>Apartments around a planted courtyard, with Alipore's leafy streets next door.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Residential · FAR 2.25</dd></div><div><dt>Floor area</dt><dd><b>≈ 16,621 sq ft</b></dd></div><div><dt>Footprint</dt><dd>up to 50% · ≈ 3,694 sq ft</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="off" role="img" aria-label="Illustration of a glass-banded office building"></svg><div class="ub"><h3>An office building</h3><p>A compact headquarters with its own 70 ft street front on a 12 m road.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="off" role="img" aria-label="Illustration of a glass-banded office building"></svg><div class="ub"><h3>An office building</h3><p>A compact headquarters with its own 70 ft street front on a 12 m road.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Business · FAR 2.00</dd></div><div><dt>Floor area</dt><dd><b>≈ 14,774 sq ft</b></dd></div><div><dt>Footprint</dt><dd>up to 40% · ≈ 2,955 sq ft</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="ret" role="img" aria-label="Illustration of a showroom with a double-height glass front and an awning"></svg><div class="ub"><h3>A flagship showroom</h3><p>Double-height glass on the street, for a brand that wants to be seen in south Kolkata.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="ret" role="img" aria-label="Illustration of a showroom with a double-height glass front and an awning"></svg><div class="ub"><h3>A flagship showroom</h3><p>Double-height glass on the street, for a brand that wants to be seen in south Kolkata.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Mercantile · FAR 2.00</dd></div><div><dt>Floor area</dt><dd><b>≈ 14,774 sq ft</b></dd></div><div><dt>Footprint</dt><dd>up to 40% · ≈ 2,955 sq ft</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="art" role="img" aria-label="Illustration of an art centre with a sawtooth roof, a round window, a chevron mural and a sculpture"></svg><div class="ub"><h3>An art centre</h3><p>Galleries, studios and a small theatre across the water from Kalighat, where the pat painters worked. The old street front's mosaic tiles could live on as a mural.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="art" role="img" aria-label="Illustration of an art centre with a sawtooth roof, a round window, a chevron mural and a sculpture"></svg><div class="ub"><h3>An art centre</h3><p>Galleries, studios and a small theatre across the water from Kalighat, where the pat painters worked. The old street front's mosaic tiles could live on as a mural.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Assembly or business · FAR 2.00</dd></div><div><dt>Floor area</dt><dd><b>≈ 14,774 sq ft</b></dd></div><div><dt>Footprint</dt><dd>up to 40% · ≈ 2,955 sq ft</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="sch" role="img" aria-label="Illustration of a school building with coloured window frames and a rooftop court"></svg><div class="ub"><h3>A school or learning centre</h3><p>Classrooms, a library and a rooftop court, about 2 km from the National Library.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="sch" role="img" aria-label="Illustration of a school building with coloured window frames and a rooftop court"></svg><div class="ub"><h3>A school or learning centre</h3><p>Classrooms, a library and a rooftop court, about 2 km from the National Library.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Educational · FAR 2.25</dd></div><div><dt>Floor area</dt><dd><b>≈ 16,621 sq ft</b></dd></div><div><dt>Footprint</dt><dd>up to 45% · ≈ 3,324 sq ft</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="hot" role="img" aria-label="Illustration of a boutique hotel with arched windows, green shutters and a lit roof pergola"></svg><div class="ub"><h3>A boutique hotel</h3><p>Arched windows, green shutters and a roof garden in the old Calcutta manner, for visitors to Alipore and Kalighat.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="hot" role="img" aria-label="Illustration of a boutique hotel with arched windows, green shutters and a lit roof pergola"></svg><div class="ub"><h3>A boutique hotel</h3><p>Arched windows, green shutters and a roof garden in the old Calcutta manner, for visitors to Alipore and Kalighat.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Use group to confirm with KMC</dd></div><div><dt>Floor area</dt><dd>Depends on classification</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="mix" role="img" aria-label="Illustration of a building with a café and striped awning below and apartments above"></svg><div class="ub"><h3>Shops below, homes above</h3><p>A café and gallery on the street, with apartments upstairs.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="mix" role="img" aria-label="Illustration of a building with a café and striped awning below and apartments above"></svg><div class="ub"><h3>Shops below, homes above</h3><p>A café and gallery on the street, with apartments upstairs.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Mixed use · FAR 2.00</dd></div><div><dt>Floor area</dt><dd><b>≈ 14,774 sq ft</b></dd></div><div><dt>Footprint</dt><dd>To confirm with KMC</dd></div></dl></div></article>
-      <article class="use"><svg viewBox="0 0 360 240" data-scene="pop" role="img" aria-label="Illustration of the old one-storey godown dressed for an exhibition, with banners, bunting and visitors"></svg><div class="ub"><h3>A godown biennale, before you build</h3><p>While plans go through approval, the old godown could host exhibitions, open studios or a film season, once the site is vacant.</p>
+      <article class="use"><svg viewBox="0 0 360 240" data-deckle data-scene="pop" role="img" aria-label="Illustration of the old one-storey godown dressed for an exhibition, with banners, bunting and visitors"></svg><div class="ub"><h3>A godown biennale, before you build</h3><p>While plans go through approval, the old godown could host exhibitions, open studios or a film season, once the site is vacant.</p>
         <dl class="uf"><div><dt>Rules</dt><dd>Temporary use; permissions apply</dd></div></dl></div></article>
     </div>
     <p class="note" style="margin-top:26px">Illustrations of possible uses, not designs. Figures come from KMC Building Rules, 2009, rules 69 and 70; they are floor area counted under the rules, not saleable area, and not an approval. Sanction also tests setbacks, parking, fire access, height and any road widening.</p>
@@ -287,6 +339,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 .pc svg{display:block;width:100%;height:auto}
 .pc figcaption{padding:14px 18px 18px;font-size:16px;line-height:1.45}
 .pc b{display:block;font:700 19px/1.2 Manrope,system-ui,sans-serif;margin-bottom:4px}
+.pc b span{display:block;font-size:15px;font-weight:600;color:#577E89;margin-top:3px}
 .cnav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
 .cnav button{font:16px Manrope,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:rgba(255,255,255,.12);color:var(--on);cursor:pointer}
 @media(max-width:860px){.rhead{grid-template-columns:minmax(0,1fr)}}
@@ -294,13 +347,13 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 <section class="deep band" id="reach">
   <div class="wrap">
     <div class="rhead">
-      <h2>Alipore, Kalighat and the old city, close at hand</h2>
+      <p class="bk" lang="bn">আলিপুর, কালীঘাট ও পুরোনো কলকাতা</p><h2>Alipore, Kalighat and the old city, close at hand</h2>
       <p class="lede">Chetla Road runs 2.27 km through the neighbourhood, linking it with Alipore, New Alipore and Tollygunge. Kalighat and Majerhat metro stations serve Chetla, and buses run along Chetla Central Road.</p>
     </div>
     <div class="cards" id="cards" tabindex="0" aria-label="Illustrated postcards of the neighbourhood">
 
       <figure class="pc">
-        <svg viewBox="0 0 400 280" role="img" aria-label="Illustration of Belvedere House, home of the National Library, among trees">
+        <svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of Belvedere House, home of the National Library, among trees">
           <rect width="400" height="280" fill="#E2D8A5"/><circle cx="322" cy="62" r="28" fill="#E1A36F"/>
           <g fill="#6F9F9C"><circle cx="28" cy="150" r="46"/><circle cx="82" cy="128" r="34"/><circle cx="374" cy="150" r="46"/><circle cx="326" cy="132" r="30"/></g>
           <rect x="62" y="124" width="276" height="90" fill="#f6f1e0"/><rect x="62" y="124" width="276" height="7" fill="#DEC484"/><rect x="62" y="116" width="276" height="8" fill="url(#bp)"/>
@@ -312,11 +365,11 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <polygon points="146,212 254,212 274,236 126,236" fill="#DEC484"/><path d="M140 220h120M134 228h132" stroke="#c9ac66" stroke-width="1.5"/>
           <g fill="#577E89"><circle cx="24" cy="236" r="26"/><circle cx="378" cy="238" r="26"/></g>
         </svg>
-        <figcaption><b>Belvedere, Alipore</b>The National Library of India and its grounds, about 2 km north.</figcaption>
+        <figcaption><b>Belvedere, Alipore <span lang="bn">বেলভেডিয়ার, আলিপুর</span></b>The National Library of India and its grounds, about 2 km north.</figcaption>
       </figure>
 
       <figure class="pc">
-        <svg viewBox="0 0 400 280" role="img" aria-label="Illustration of the Victoria Memorial's marble dome reflected in a pool at sunset">
+        <svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of the Victoria Memorial's marble dome reflected in a pool at sunset">
           <defs><linearGradient id="gvm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1A36F"/><stop offset="1" stop-color="#E2D8A5"/></linearGradient></defs>
           <rect width="400" height="280" fill="url(#gvm)"/>
           <g fill="#577E89" opacity=".85"><circle cx="20" cy="190" r="34"/><circle cx="58" cy="198" r="24"/><circle cx="382" cy="190" r="34"/><circle cx="344" cy="198" r="24"/></g>
@@ -329,11 +382,11 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <rect y="206" width="400" height="74" fill="#86ada8"/><rect x="110" y="216" width="180" height="40" fill="#6F9F9C"/>
           <path d="M164 216a36 30 0 0 0 72 0z" fill="#fbf8ee" opacity=".35"/><path d="M118 226h60M222 238h60M150 248h100" stroke="#E2D8A5" opacity=".5"/>
         </svg>
-        <figcaption><b>Victoria Memorial</b>Marble, lawns and the Maidan beyond, about 3 km.</figcaption>
+        <figcaption><b>Victoria Memorial <span lang="bn">ভিক্টোরিয়া মেমোরিয়াল</span></b>Marble, lawns and the Maidan beyond, about 3 km.</figcaption>
       </figure>
 
       <figure class="pc">
-        <svg viewBox="0 0 400 280" role="img" aria-label="Illustration of country boats on the Adi Ganga below a nine-spired Bengal temple and palms">
+        <svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of country boats on the Adi Ganga below a nine-spired Bengal temple and palms">
           <rect width="400" height="280" fill="#E2D8A5"/><circle cx="74" cy="64" r="24" fill="#E1A36F"/>
           <g fill="#6F9F9C"><circle cx="30" cy="146" r="26"/><circle cx="350" cy="144" r="30"/><circle cx="390" cy="150" r="22"/></g>
           <path d="M96 156C98 130 104 110 112 88" stroke="#577E89" stroke-width="5" fill="none"/><path d="M112 88q-24-4-34 10M112 88q-8-20-26-22M112 88q14-18 32-12M112 88q22 2 28 18M112 88q2-24 14-30" stroke="#577E89" stroke-width="4" fill="none" stroke-linecap="round"/>
@@ -351,11 +404,11 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <path d="M188 240 212 188" stroke="#243a42" stroke-width="2"/><circle cx="196" cy="216" r="5" fill="#243a42"/><path d="M196 221v14" stroke="#243a42" stroke-width="4"/>
           <path d="M270 200q44 12 92 0l-6 7q-40 10-80 0z" fill="#243a42"/><path d="M290 200q20-18 46 0z" fill="#DEC484"/>
         </svg>
-        <figcaption><b>The Adi Ganga at Chetla</b>Country boats on the old channel, and Chetla's temple spires. The Radhakanta temple is about 1.4 km away.</figcaption>
+        <figcaption><b>The Adi Ganga at Chetla <span lang="bn">চেতলায় আদি গঙ্গা</span></b>Country boats on the old channel, and Chetla's temple spires. The Radhakanta temple is about 1.4 km away.</figcaption>
       </figure>
 
       <figure class="pc">
-        <svg viewBox="0 0 400 280" role="img" aria-label="Illustration of a yellow taxi on a tree-lined avenue">
+        <svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of a yellow taxi on a tree-lined avenue">
           <rect width="400" height="280" fill="#E2D8A5"/>
           <g fill="#6F9F9C" opacity=".7"><circle cx="170" cy="146" r="14"/><circle cx="230" cy="146" r="14"/><circle cx="200" cy="142" r="12"/></g>
           <polygon points="190,150 210,150 360,280 40,280" fill="#577E89"/>
@@ -370,7 +423,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <path d="M160 230q9-14 22-14h16v14zM204 216h20q14 0 22 14h-42z" fill="#577E89"/><rect x="190" y="202" width="20" height="8" rx="2" fill="#E1A36F"/>
           <circle cx="146" cy="258" r="14" fill="#243a42"/><circle cx="146" cy="258" r="5" fill="#E2D8A5"/><circle cx="258" cy="258" r="14" fill="#243a42"/><circle cx="258" cy="258" r="5" fill="#E2D8A5"/><circle cx="288" cy="242" r="4" fill="#fbf3d6"/>
         </svg>
-        <figcaption><b>Alipore's avenues</b>Old walls, tall trees and Kolkata's yellow taxis, right next door.</figcaption>
+        <figcaption><b>Alipore's avenues <span lang="bn">আলিপুরের পথ</span></b>Old walls, tall trees and Kolkata's yellow taxis, right next door.</figcaption>
       </figure>
 
     </div>
@@ -393,11 +446,11 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 </style>
 <section class="band city" id="city">
   <div class="wrap">
-    <h2>A city of bridges, festivals and ideas</h2>
+    <p class="bk" lang="bn">সেতু, উৎসব আর ভাবনার শহর</p><h2>A city of bridges, festivals and ideas</h2>
     <p class="lede">To buy in Chetla is to buy into Kolkata: capital of British India until 1911, a port city that welcomed traders from across Asia, and a city that has never stopped reading, celebrating and arguing.</p>
 
     <div class="crow">
-      <div class="cimg"><svg viewBox="0 0 400 280" role="img" aria-label="Illustration of Howrah Bridge's steel cantilevers over the Hooghly at sunset">
+      <div class="cimg"><svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of Howrah Bridge's steel cantilevers over the Hooghly at sunset">
           <defs><linearGradient id="ghb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2D8A5"/><stop offset="1" stop-color="#E1A36F"/></linearGradient></defs>
           <rect width="400" height="280" fill="url(#ghb)"/><circle cx="200" cy="150" r="42" fill="#f1d2a6"/>
           <rect y="200" width="400" height="80" fill="#577E89"/><path d="M20 222h70M150 236h100M290 226h80M60 258h120M240 266h110" stroke="#6F9F9C" stroke-width="2"/>
@@ -411,14 +464,14 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <path d="M150 244q20 6 42 0l-4 5q-17 4-34 0z" fill="#243a42"/><path d="M300 254q16 5 34 0l-3 4q-14 3-28 0z" fill="#243a42"/>
         </svg></div>
       <div>
-        <p class="kfig">1943</p><p class="kcap">Howrah Bridge opens to traffic</p>
+        <p class="kfig">1943</p><p class="kcap">Howrah Bridge opens to traffic · <span lang="bn">হাওড়া ব্রিজ</span></p>
         <h3>A bridge riveted together without a single nut or bolt</h3>
         <p>Opened on 3 February 1943, Howrah Bridge is often called the busiest cantilever bridge in the world, carrying about 100,000 vehicles and 150,000 people across the Hooghly every day. It was renamed Rabindra Setu after Tagore in 1965, but the city still calls it Howrah Bridge. It stands about 7 km north of Chetla.</p>
       </div>
     </div>
 
     <div class="crow flip">
-      <div class="cimg"><svg viewBox="0 0 400 280" role="img" aria-label="Illustration of a lit Durga Puja pandal gate at night with a dhak drum and string lights">
+      <div class="cimg"><svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of a lit Durga Puja pandal gate at night with a dhak drum and string lights">
           <defs><radialGradient id="gpj" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#f3d9a2"/><stop offset="1" stop-color="#E1A36F" stop-opacity="0"/></radialGradient></defs>
           <rect width="400" height="280" fill="#243a42"/><circle cx="200" cy="160" r="130" fill="url(#gpj)"/>
           <path d="M0 34Q100 70 200 40T400 34" fill="none" stroke="#577E89"/>
@@ -433,7 +486,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
           <g fill="#162429"><circle cx="150" cy="248" r="10"/><rect x="138" y="256" width="24" height="30" rx="10"/><circle cx="196" cy="252" r="9"/><rect x="185" y="259" width="22" height="30" rx="10"/><circle cx="246" cy="246" r="10"/><rect x="234" y="254" width="24" height="30" rx="10"/><circle cx="330" cy="250" r="10"/><rect x="318" y="258" width="24" height="30" rx="10"/></g>
         </svg></div>
       <div>
-        <p class="kfig">2021</p><p class="kcap">UNESCO lists Durga Puja in Kolkata</p>
+        <p class="kfig">2021</p><p class="kcap">UNESCO lists Durga Puja in Kolkata · <span lang="bn">দুর্গাপূজা</span></p>
         <h3>Every autumn, the whole city becomes a gallery</h3>
         <p>For five days, neighbourhoods build pandals, light their streets and beat the dhak late into the night. In December 2021 UNESCO inscribed Durga Puja in Kolkata on its Representative List of the Intangible Cultural Heritage of Humanity. On Chetla Road itself, family pujas go back more than a century.</p>
       </div>
@@ -441,7 +494,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 
     <div class="crow">
       <div class="cimg">
-        <svg viewBox="0 0 400 280" role="img" aria-label="Illustration of a Kolkata street with a church spire, minarets, a Chinese temple roof, a domed hall and a Bengal temple behind a tram">
+        <svg viewBox="0 0 400 280" data-deckle role="img" aria-label="Illustration of a Kolkata street with a church spire, minarets, a Chinese temple roof, a domed hall and a Bengal temple behind a tram">
           <defs><linearGradient id="gcs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2D8A5"/><stop offset="1" stop-color="#DEC484"/></linearGradient></defs>
           <rect width="400" height="280" fill="url(#gcs)"/><circle cx="332" cy="56" r="24" fill="#E1A36F"/>
           <g fill="#6F9F9C">
@@ -461,6 +514,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
         </svg>
       </div>
       <div>
+        <p class="kcap" style="margin-top:0">Port city · <span lang="bn">বন্দর শহর</span></p>
         <h3>A port city that welcomed the world</h3>
         <ul class="chips"><li>Armenian</li><li>Baghdadi Jewish</li><li>Parsi</li><li>Chinese</li><li>Anglo-Indian</li><li>Marwari</li></ul>
         <p>As Calcutta grew into a trading capital, Armenians, Baghdadi Jews, Parsis and Chinese settled around its old bazaars and built churches, synagogues and temples within walking distance of mosques and Hindu shrines. The city still has India's only Chinatown, and its oldest church is the Armenian Holy Church of Nazareth.</p>
@@ -469,12 +523,12 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
     </div>
 
     <div class="crow flip">
-      <div class="cimg"><svg id="sv-books" viewBox="0 0 400 280" role="img" aria-label="Illustration of College Street book stalls with shelves of books, piles on the pavement and a browsing reader"></svg></div>
+      <div class="cimg"><svg id="sv-books" data-deckle viewBox="0 0 400 280" role="img" aria-label="Illustration of College Street book stalls with shelves of books, piles on the pavement and a browsing reader"></svg></div>
       <div>
         <p class="kfig">6</p><p class="kcap">Nobel laureates who called Kolkata home</p>
         <h3>A city of readers and Nobel laureates</h3>
         <ol class="nob"><li><b>1902</b>Ronald Ross</li><li><b>1913</b>Rabindranath Tagore</li><li><b>1930</b>C. V. Raman</li><li><b>1979</b>Mother Teresa</li><li><b>1998</b>Amartya Sen</li><li><b>2019</b>Abhijit Banerjee</li></ol>
-        <p>The Asiatic Society was founded here in 1784. College Street's Boi Para, "the book neighbourhood", is described as the world's largest second-hand book market, and the Kolkata Book Fair has long been hailed as Asia's biggest. All of it is a short drive from Chetla Road.</p>
+        <p>The Asiatic Society was founded here in 1784. College Street's Boi Para, <span lang="bn">বইপাড়া</span>, "the book neighbourhood", is described as the world's largest second-hand book market, and the Kolkata Book Fair has long been hailed as Asia's biggest. All of it is a short drive from Chetla Road.</p>
       </div>
     </div>
 
@@ -505,7 +559,7 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
 <section class="band" id="story">
   <div class="wrap sgrid">
     <div>
-      <h2>A godown on Bengal's old goods route</h2>
+      <p class="bk" lang="bn">চেতলার ইতিহাস</p><h2>A godown on Bengal's old goods route</h2>
       <p class="lede">Chetla grew on the bank of the Adi Ganga, <span lang="bn">আদি গঙ্গা</span>, the channel that carried the Hooghly's main flow until the 17th century.</p>
       <p>From 1775 a Company officer, William Tolly, deepened its upper stretch into the canal that still bears his name. It soon became the main artery for goods coming into Calcutta from the rest of the province, and Chetla, on its bank, grew into a crowded business quarter.</p>
       <p>Warehouses were the buildings of that trade, and 7/2 Chetla Road was one of them. Its next chapter is open.</p>
@@ -554,7 +608,7 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
     <div>
       <p class="bn-q" lang="bn">বই-এর বাড়ি</p>
       <h2>Sold by a family of readers and writers</h2>
-      <svg id="sv-room" viewBox="0 0 400 280" role="img" aria-label="Illustration of a book-lined reading room with an armchair, a lamp, a cup of tea and green-shuttered window"></svg>
+      <svg id="sv-room" data-deckle viewBox="0 0 400 280" role="img" aria-label="Illustration of a book-lined reading room with an armchair, a lamp, a cup of tea and green-shuttered window"></svg>
     </div>
     <div>
       <p class="lede">7/2 Chetla Road belongs to Supriya Chattopadhyaya and Sohini Chattopadhyay, a Kolkata family whose lives run through books.</p>
@@ -576,7 +630,7 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
 </style>
 <section class="band" id="diligence">
   <div class="wrap">
-    <h2>What to check before you offer</h2>
+    <p class="bk" lang="bn">কেনার আগে যা দেখে নেবেন</p><h2>What to check before you offer</h2>
     <p class="lede">A serious buyer will look into all of this. We would rather you knew it now.</p>
     <ul class="dlist">
       <li><b>Area</b>686.271 sq m on the survey of 12 July 2025. Confirm it against the deed and a fresh measurement.</li>
@@ -612,7 +666,7 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
 </style>
 <section class="deep band" id="offer">
   <div class="wrap">
-    <h2>Offers are invited for the whole parcel</h2>
+    <p class="bk" lang="bn">প্রস্তাব আহ্বান</p><h2>Offers are invited for the whole parcel</h2>
     <p class="lede">There is no asking price. Tell us who you are and what you would pay for the whole property in ₹ crore.</p>
     <div class="steps">
       <div><b>Introduce</b><span>Use the form below, or email ayobi.bru@gmail.com.</span></div>
@@ -658,7 +712,7 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
   <div class="wrap">
     <p class="flogo"><svg class="logo" viewBox="0 0 48 60" fill="none" stroke="#efe8cb" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path fill="#6F9F9C" stroke="none" d="M9 56V23h30v33z"/><path fill="#E1A36F" stroke="none" d="M9 23a15 15 0 0 1 30 0z"/><path d="M5 56V23a19 19 0 0 1 38 0v33M9 56V23a15 15 0 0 1 30 0v33M1 56h46M3 23h42M4 26h40M24 26v30"/><path d="M13 52V30h7v22zM28 52V30h7v22zM13 45h7m8 0h7"/><path d="M24 22V8m0 14L13.4 12.5M24 22l10.6-9.5M24 22 10 17m14 5 14-5M18 22a6 6 0 0 1 12 0" stroke-width="1.35"/></svg><span><span class="num">7/2</span> Chetla Road, Kolkata 700027 · <span lang="bn">৭/২ চেতলা রোড</span></span></p>
     <p>Enquiries: <a href="mailto:ayobi.bru@gmail.com">ayobi.bru@gmail.com</a></p>
-    <p>A private sale by the owners. Particulars are indicative and subject to verification. All pictures are illustrations.</p>
+    <p>A private sale by the owners. Particulars are indicative and subject to verification. Drawings are illustrations; the photographs show the site as it stands.</p>
   </div>
 </footer>
 
@@ -723,6 +777,8 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
   for (const x of [25, 27.8]) { const w = P(x, -12.2, 0.35); o += `<circle cx="${f1(w[0])}" cy="${f1(w[1])}" r="5" fill="#1c2b30"/>`; }
   const rp = P(-15, -10.6, 0);
   o += tx(rp, "Chetla Road", `fill="#E2D8A5" font-family="Manrope,sans-serif" font-style="italic" font-size="34" transform="rotate(18.5 ${f1(rp[0])} ${f1(rp[1])})"`);
+  const rb = P(-13.6, -3.9, 0);
+  o += tx(rb, "চেতলা রোড", `lang="bn" fill="#E2D8A5" font-size="25" transform="rotate(18.5 ${f1(rb[0])} ${f1(rb[1])})"`);
   const tp = P(-14.5, 18, 15);
   o += tx(tp, "7/1", `fill="#1b2a30" font-family="Manrope,sans-serif" font-size="26"`) + tx([tp[0] - 14, tp[1] + 26], "five storeys", `fill="#1b2a30" font-family="Manrope,sans-serif" font-size="20"`);
   o += tx(P(28, 25, 3.6), "8A", `fill="#1b2a30" font-family="Manrope,sans-serif" font-size="24"`);
@@ -784,6 +840,18 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
   $("#next").addEventListener("click", () => step(1));
   cards.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
 
+  /* Sketchbook: slide between each drawing and its photograph */
+  document.querySelectorAll(".cmp").forEach(c => {
+    const r = c.querySelector("input");
+    const set = v => { v = Math.max(0, Math.min(100, v)); c.style.setProperty("--p", v + "%"); r.value = Math.round(v); };
+    const at = e => { const b = c.getBoundingClientRect(); set((e.clientX - b.left) / b.width * 100); };
+    let down = false;
+    c.addEventListener("pointerdown", e => { down = true; c.setPointerCapture(e.pointerId); at(e); });
+    c.addEventListener("pointermove", e => { if (down) at(e); });
+    ["pointerup", "pointercancel"].forEach(t => c.addEventListener(t, () => { down = false; }));
+    r.addEventListener("input", () => set(+r.value));
+  });
+
   /* Expression of interest */
   let text = "";
   const form = $("#eoi");
@@ -822,5 +890,155 @@ details ul{padding-left:20px;color:var(--mute)}details li{margin:4px 0}
   });
 }
 </script>
+<!--sk-->
+<script>/* rough.js 4.6 (MIT, Preet Shihn) */
+var rough=function(){"use strict";function t(t,e,s){if(t&&t.length){const[n,o]=e,a=Math.PI/180*s,h=Math.cos(a),r=Math.sin(a);for(const e of t){const[t,s]=e;e[0]=(t-n)*h-(s-o)*r+n,e[1]=(t-n)*r+(s-o)*h+o}}}function e(t,e){return t[0]===e[0]&&t[1]===e[1]}function s(s,n,o,a=1){const h=o,r=Math.max(n,.1),i=s[0]&&s[0][0]&&"number"==typeof s[0][0]?[s]:s,c=[0,0];if(h)for(const e of i)t(e,c,h);const l=function(t,s,n){const o=[];for(const s of t){const t=[...s];e(t[0],t[t.length-1])||t.push([t[0][0],t[0][1]]),t.length>2&&o.push(t)}const a=[];s=Math.max(s,.1);const h=[];for(const t of o)for(let e=0;e<t.length-1;e++){const s=t[e],n=t[e+1];if(s[1]!==n[1]){const t=Math.min(s[1],n[1]);h.push({ymin:t,ymax:Math.max(s[1],n[1]),x:t===s[1]?s[0]:n[0],islope:(n[0]-s[0])/(n[1]-s[1])})}}if(h.sort(((t,e)=>t.ymin<e.ymin?-1:t.ymin>e.ymin?1:t.x<e.x?-1:t.x>e.x?1:t.ymax===e.ymax?0:(t.ymax-e.ymax)/Math.abs(t.ymax-e.ymax))),!h.length)return a;let r=[],i=h[0].ymin,c=0;for(;r.length||h.length;){if(h.length){let t=-1;for(let e=0;e<h.length&&!(h[e].ymin>i);e++)t=e;h.splice(0,t+1).forEach((t=>{r.push({s:i,edge:t})}))}if(r=r.filter((t=>!(t.edge.ymax<=i))),r.sort(((t,e)=>t.edge.x===e.edge.x?0:(t.edge.x-e.edge.x)/Math.abs(t.edge.x-e.edge.x))),(1!==n||c%s==0)&&r.length>1)for(let t=0;t<r.length;t+=2){const e=t+1;if(e>=r.length)break;const s=r[t].edge,n=r[e].edge;a.push([[Math.round(s.x),i],[Math.round(n.x),i]])}i+=n,r.forEach((t=>{t.edge.x=t.edge.x+n*t.edge.islope})),c++}return a}(i,r,a);if(h){for(const e of i)t(e,c,-h);!function(e,s,n){const o=[];e.forEach((t=>o.push(...t))),t(o,s,n)}(l,c,-h)}return l}function n(t,e){var n;const o=e.hachureAngle+90;let a=e.hachureGap;a<0&&(a=4*e.strokeWidth),a=Math.round(Math.max(a,.1));let h=1;return e.roughness>=1&&((null===(n=e.randomizer)||void 0===n?void 0:n.next())||Math.random())>.7&&(h=a),s(t,a,o,h||1)}class o{constructor(t){this.helper=t}fillPolygons(t,e){return this._fillPolygons(t,e)}_fillPolygons(t,e){const s=n(t,e);return{type:"fillSketch",ops:this.renderLines(s,e)}}renderLines(t,e){const s=[];for(const n of t)s.push(...this.helper.doubleLineOps(n[0][0],n[0][1],n[1][0],n[1][1],e));return s}}function a(t){const e=t[0],s=t[1];return Math.sqrt(Math.pow(e[0]-s[0],2)+Math.pow(e[1]-s[1],2))}class h extends o{fillPolygons(t,e){let s=e.hachureGap;s<0&&(s=4*e.strokeWidth),s=Math.max(s,.1);const o=n(t,Object.assign({},e,{hachureGap:s})),h=Math.PI/180*e.hachureAngle,r=[],i=.5*s*Math.cos(h),c=.5*s*Math.sin(h);for(const[t,e]of o)a([t,e])&&r.push([[t[0]-i,t[1]+c],[...e]],[[t[0]+i,t[1]-c],[...e]]);return{type:"fillSketch",ops:this.renderLines(r,e)}}}class r extends o{fillPolygons(t,e){const s=this._fillPolygons(t,e),n=Object.assign({},e,{hachureAngle:e.hachureAngle+90}),o=this._fillPolygons(t,n);return s.ops=s.ops.concat(o.ops),s}}class i{constructor(t){this.helper=t}fillPolygons(t,e){const s=n(t,e=Object.assign({},e,{hachureAngle:0}));return this.dotsOnLines(s,e)}dotsOnLines(t,e){const s=[];let n=e.hachureGap;n<0&&(n=4*e.strokeWidth),n=Math.max(n,.1);let o=e.fillWeight;o<0&&(o=e.strokeWidth/2);const h=n/4;for(const r of t){const t=a(r),i=t/n,c=Math.ceil(i)-1,l=t-c*n,u=(r[0][0]+r[1][0])/2-n/4,p=Math.min(r[0][1],r[1][1]);for(let t=0;t<c;t++){const a=p+l+t*n,r=u-h+2*Math.random()*h,i=a-h+2*Math.random()*h,c=this.helper.ellipse(r,i,o,o,e);s.push(...c.ops)}}return{type:"fillSketch",ops:s}}}class c{constructor(t){this.helper=t}fillPolygons(t,e){const s=n(t,e);return{type:"fillSketch",ops:this.dashedLine(s,e)}}dashedLine(t,e){const s=e.dashOffset<0?e.hachureGap<0?4*e.strokeWidth:e.hachureGap:e.dashOffset,n=e.dashGap<0?e.hachureGap<0?4*e.strokeWidth:e.hachureGap:e.dashGap,o=[];return t.forEach((t=>{const h=a(t),r=Math.floor(h/(s+n)),i=(h+n-r*(s+n))/2;let c=t[0],l=t[1];c[0]>l[0]&&(c=t[1],l=t[0]);const u=Math.atan((l[1]-c[1])/(l[0]-c[0]));for(let t=0;t<r;t++){const a=t*(s+n),h=a+s,r=[c[0]+a*Math.cos(u)+i*Math.cos(u),c[1]+a*Math.sin(u)+i*Math.sin(u)],l=[c[0]+h*Math.cos(u)+i*Math.cos(u),c[1]+h*Math.sin(u)+i*Math.sin(u)];o.push(...this.helper.doubleLineOps(r[0],r[1],l[0],l[1],e))}})),o}}class l{constructor(t){this.helper=t}fillPolygons(t,e){const s=e.hachureGap<0?4*e.strokeWidth:e.hachureGap,o=e.zigzagOffset<0?s:e.zigzagOffset,a=n(t,e=Object.assign({},e,{hachureGap:s+o}));return{type:"fillSketch",ops:this.zigzagLines(a,o,e)}}zigzagLines(t,e,s){const n=[];return t.forEach((t=>{const o=a(t),h=Math.round(o/(2*e));let r=t[0],i=t[1];r[0]>i[0]&&(r=t[1],i=t[0]);const c=Math.atan((i[1]-r[1])/(i[0]-r[0]));for(let t=0;t<h;t++){const o=2*t*e,a=2*(t+1)*e,h=Math.sqrt(2*Math.pow(e,2)),i=[r[0]+o*Math.cos(c),r[1]+o*Math.sin(c)],l=[r[0]+a*Math.cos(c),r[1]+a*Math.sin(c)],u=[i[0]+h*Math.cos(c+Math.PI/4),i[1]+h*Math.sin(c+Math.PI/4)];n.push(...this.helper.doubleLineOps(i[0],i[1],u[0],u[1],s),...this.helper.doubleLineOps(u[0],u[1],l[0],l[1],s))}})),n}}const u={};class p{constructor(t){this.seed=t}next(){return this.seed?(2**31-1&(this.seed=Math.imul(48271,this.seed)))/2**31:Math.random()}}const f=0,d=1,g=2,M={A:7,a:7,C:6,c:6,H:1,h:1,L:2,l:2,M:2,m:2,Q:4,q:4,S:4,s:4,T:2,t:2,V:1,v:1,Z:0,z:0};function k(t,e){return t.type===e}function b(t){const e=[],s=function(t){const e=new Array;for(;""!==t;)if(t.match(/^([ \t\r\n,]+)/))t=t.substr(RegExp.$1.length);else if(t.match(/^([aAcChHlLmMqQsStTvVzZ])/))e[e.length]={type:f,text:RegExp.$1},t=t.substr(RegExp.$1.length);else{if(!t.match(/^(([-+]?[0-9]+(\.[0-9]*)?|[-+]?\.[0-9]+)([eE][-+]?[0-9]+)?)/))return[];e[e.length]={type:d,text:`${parseFloat(RegExp.$1)}`},t=t.substr(RegExp.$1.length)}return e[e.length]={type:g,text:""},e}(t);let n="BOD",o=0,a=s[o];for(;!k(a,g);){let h=0;const r=[];if("BOD"===n){if("M"!==a.text&&"m"!==a.text)return b("M0,0"+t);o++,h=M[a.text],n=a.text}else k(a,d)?h=M[n]:(o++,h=M[a.text],n=a.text);if(!(o+h<s.length))throw new Error("Path data ended short");for(let t=o;t<o+h;t++){const e=s[t];if(!k(e,d))throw new Error("Param not a number: "+n+","+e.text);r[r.length]=+e.text}if("number"!=typeof M[n])throw new Error("Bad segment: "+n);{const t={key:n,data:r};e.push(t),o+=h,a=s[o],"M"===n&&(n="L"),"m"===n&&(n="l")}}return e}function y(t){let e=0,s=0,n=0,o=0;const a=[];for(const{key:h,data:r}of t)switch(h){case"M":a.push({key:"M",data:[...r]}),[e,s]=r,[n,o]=r;break;case"m":e+=r[0],s+=r[1],a.push({key:"M",data:[e,s]}),n=e,o=s;break;case"L":a.push({key:"L",data:[...r]}),[e,s]=r;break;case"l":e+=r[0],s+=r[1],a.push({key:"L",data:[e,s]});break;case"C":a.push({key:"C",data:[...r]}),e=r[4],s=r[5];break;case"c":{const t=r.map(((t,n)=>n%2?t+s:t+e));a.push({key:"C",data:t}),e=t[4],s=t[5];break}case"Q":a.push({key:"Q",data:[...r]}),e=r[2],s=r[3];break;case"q":{const t=r.map(((t,n)=>n%2?t+s:t+e));a.push({key:"Q",data:t}),e=t[2],s=t[3];break}case"A":a.push({key:"A",data:[...r]}),e=r[5],s=r[6];break;case"a":e+=r[5],s+=r[6],a.push({key:"A",data:[r[0],r[1],r[2],r[3],r[4],e,s]});break;case"H":a.push({key:"H",data:[...r]}),e=r[0];break;case"h":e+=r[0],a.push({key:"H",data:[e]});break;case"V":a.push({key:"V",data:[...r]}),s=r[0];break;case"v":s+=r[0],a.push({key:"V",data:[s]});break;case"S":a.push({key:"S",data:[...r]}),e=r[2],s=r[3];break;case"s":{const t=r.map(((t,n)=>n%2?t+s:t+e));a.push({key:"S",data:t}),e=t[2],s=t[3];break}case"T":a.push({key:"T",data:[...r]}),e=r[0],s=r[1];break;case"t":e+=r[0],s+=r[1],a.push({key:"T",data:[e,s]});break;case"Z":case"z":a.push({key:"Z",data:[]}),e=n,s=o}return a}function m(t){const e=[];let s="",n=0,o=0,a=0,h=0,r=0,i=0;for(const{key:c,data:l}of t){switch(c){case"M":e.push({key:"M",data:[...l]}),[n,o]=l,[a,h]=l;break;case"C":e.push({key:"C",data:[...l]}),n=l[4],o=l[5],r=l[2],i=l[3];break;case"L":e.push({key:"L",data:[...l]}),[n,o]=l;break;case"H":n=l[0],e.push({key:"L",data:[n,o]});break;case"V":o=l[0],e.push({key:"L",data:[n,o]});break;case"S":{let t=0,a=0;"C"===s||"S"===s?(t=n+(n-r),a=o+(o-i)):(t=n,a=o),e.push({key:"C",data:[t,a,...l]}),r=l[0],i=l[1],n=l[2],o=l[3];break}case"T":{const[t,a]=l;let h=0,c=0;"Q"===s||"T"===s?(h=n+(n-r),c=o+(o-i)):(h=n,c=o);const u=n+2*(h-n)/3,p=o+2*(c-o)/3,f=t+2*(h-t)/3,d=a+2*(c-a)/3;e.push({key:"C",data:[u,p,f,d,t,a]}),r=h,i=c,n=t,o=a;break}case"Q":{const[t,s,a,h]=l,c=n+2*(t-n)/3,u=o+2*(s-o)/3,p=a+2*(t-a)/3,f=h+2*(s-h)/3;e.push({key:"C",data:[c,u,p,f,a,h]}),r=t,i=s,n=a,o=h;break}case"A":{const t=Math.abs(l[0]),s=Math.abs(l[1]),a=l[2],h=l[3],r=l[4],i=l[5],c=l[6];if(0===t||0===s)e.push({key:"C",data:[n,o,i,c,i,c]}),n=i,o=c;else if(n!==i||o!==c){x(n,o,i,c,t,s,a,h,r).forEach((function(t){e.push({key:"C",data:t})})),n=i,o=c}break}case"Z":e.push({key:"Z",data:[]}),n=a,o=h}s=c}return e}function w(t,e,s){return[t*Math.cos(s)-e*Math.sin(s),t*Math.sin(s)+e*Math.cos(s)]}function x(t,e,s,n,o,a,h,r,i,c){const l=(u=h,Math.PI*u/180);var u;let p=[],f=0,d=0,g=0,M=0;if(c)[f,d,g,M]=c;else{[t,e]=w(t,e,-l),[s,n]=w(s,n,-l);const h=(t-s)/2,c=(e-n)/2;let u=h*h/(o*o)+c*c/(a*a);u>1&&(u=Math.sqrt(u),o*=u,a*=u);const p=o*o,k=a*a,b=p*k-p*c*c-k*h*h,y=p*c*c+k*h*h,m=(r===i?-1:1)*Math.sqrt(Math.abs(b/y));g=m*o*c/a+(t+s)/2,M=m*-a*h/o+(e+n)/2,f=Math.asin(parseFloat(((e-M)/a).toFixed(9))),d=Math.asin(parseFloat(((n-M)/a).toFixed(9))),t<g&&(f=Math.PI-f),s<g&&(d=Math.PI-d),f<0&&(f=2*Math.PI+f),d<0&&(d=2*Math.PI+d),i&&f>d&&(f-=2*Math.PI),!i&&d>f&&(d-=2*Math.PI)}let k=d-f;if(Math.abs(k)>120*Math.PI/180){const t=d,e=s,r=n;d=i&&d>f?f+120*Math.PI/180*1:f+120*Math.PI/180*-1,p=x(s=g+o*Math.cos(d),n=M+a*Math.sin(d),e,r,o,a,h,0,i,[d,t,g,M])}k=d-f;const b=Math.cos(f),y=Math.sin(f),m=Math.cos(d),P=Math.sin(d),v=Math.tan(k/4),S=4/3*o*v,O=4/3*a*v,L=[t,e],T=[t+S*y,e-O*b],D=[s+S*P,n-O*m],A=[s,n];if(T[0]=2*L[0]-T[0],T[1]=2*L[1]-T[1],c)return[T,D,A].concat(p);{p=[T,D,A].concat(p);const t=[];for(let e=0;e<p.length;e+=3){const s=w(p[e][0],p[e][1],l),n=w(p[e+1][0],p[e+1][1],l),o=w(p[e+2][0],p[e+2][1],l);t.push([s[0],s[1],n[0],n[1],o[0],o[1]])}return t}}const P={randOffset:function(t,e){return G(t,e)},randOffsetWithRange:function(t,e,s){return E(t,e,s)},ellipse:function(t,e,s,n,o){const a=T(s,n,o);return D(t,e,o,a).opset},doubleLineOps:function(t,e,s,n,o){return $(t,e,s,n,o,!0)}};function v(t,e,s,n,o){return{type:"path",ops:$(t,e,s,n,o)}}function S(t,e,s){const n=(t||[]).length;if(n>2){const o=[];for(let e=0;e<n-1;e++)o.push(...$(t[e][0],t[e][1],t[e+1][0],t[e+1][1],s));return e&&o.push(...$(t[n-1][0],t[n-1][1],t[0][0],t[0][1],s)),{type:"path",ops:o}}return 2===n?v(t[0][0],t[0][1],t[1][0],t[1][1],s):{type:"path",ops:[]}}function O(t,e,s,n,o){return function(t,e){return S(t,!0,e)}([[t,e],[t+s,e],[t+s,e+n],[t,e+n]],o)}function L(t,e){if(t.length){const s="number"==typeof t[0][0]?[t]:t,n=j(s[0],1*(1+.2*e.roughness),e),o=e.disableMultiStroke?[]:j(s[0],1.5*(1+.22*e.roughness),z(e));for(let t=1;t<s.length;t++){const a=s[t];if(a.length){const t=j(a,1*(1+.2*e.roughness),e),s=e.disableMultiStroke?[]:j(a,1.5*(1+.22*e.roughness),z(e));for(const e of t)"move"!==e.op&&n.push(e);for(const t of s)"move"!==t.op&&o.push(t)}}return{type:"path",ops:n.concat(o)}}return{type:"path",ops:[]}}function T(t,e,s){const n=Math.sqrt(2*Math.PI*Math.sqrt((Math.pow(t/2,2)+Math.pow(e/2,2))/2)),o=Math.ceil(Math.max(s.curveStepCount,s.curveStepCount/Math.sqrt(200)*n)),a=2*Math.PI/o;let h=Math.abs(t/2),r=Math.abs(e/2);const i=1-s.curveFitting;return h+=G(h*i,s),r+=G(r*i,s),{increment:a,rx:h,ry:r}}function D(t,e,s,n){const[o,a]=F(n.increment,t,e,n.rx,n.ry,1,n.increment*E(.1,E(.4,1,s),s),s);let h=q(o,null,s);if(!s.disableMultiStroke&&0!==s.roughness){const[o]=F(n.increment,t,e,n.rx,n.ry,1.5,0,s),a=q(o,null,s);h=h.concat(a)}return{estimatedPoints:a,opset:{type:"path",ops:h}}}function A(t,e,s,n,o,a,h,r,i){const c=t,l=e;let u=Math.abs(s/2),p=Math.abs(n/2);u+=G(.01*u,i),p+=G(.01*p,i);let f=o,d=a;for(;f<0;)f+=2*Math.PI,d+=2*Math.PI;d-f>2*Math.PI&&(f=0,d=2*Math.PI);const g=2*Math.PI/i.curveStepCount,M=Math.min(g/2,(d-f)/2),k=V(M,c,l,u,p,f,d,1,i);if(!i.disableMultiStroke){const t=V(M,c,l,u,p,f,d,1.5,i);k.push(...t)}return h&&(r?k.push(...$(c,l,c+u*Math.cos(f),l+p*Math.sin(f),i),...$(c,l,c+u*Math.cos(d),l+p*Math.sin(d),i)):k.push({op:"lineTo",data:[c,l]},{op:"lineTo",data:[c+u*Math.cos(f),l+p*Math.sin(f)]})),{type:"path",ops:k}}function _(t,e){const s=m(y(b(t))),n=[];let o=[0,0],a=[0,0];for(const{key:t,data:h}of s)switch(t){case"M":a=[h[0],h[1]],o=[h[0],h[1]];break;case"L":n.push(...$(a[0],a[1],h[0],h[1],e)),a=[h[0],h[1]];break;case"C":{const[t,s,o,r,i,c]=h;n.push(...Z(t,s,o,r,i,c,a,e)),a=[i,c];break}case"Z":n.push(...$(a[0],a[1],o[0],o[1],e)),a=[o[0],o[1]]}return{type:"path",ops:n}}function I(t,e){const s=[];for(const n of t)if(n.length){const t=e.maxRandomnessOffset||0,o=n.length;if(o>2){s.push({op:"move",data:[n[0][0]+G(t,e),n[0][1]+G(t,e)]});for(let a=1;a<o;a++)s.push({op:"lineTo",data:[n[a][0]+G(t,e),n[a][1]+G(t,e)]})}}return{type:"fillPath",ops:s}}function C(t,e){return function(t,e){let s=t.fillStyle||"hachure";if(!u[s])switch(s){case"zigzag":u[s]||(u[s]=new h(e));break;case"cross-hatch":u[s]||(u[s]=new r(e));break;case"dots":u[s]||(u[s]=new i(e));break;case"dashed":u[s]||(u[s]=new c(e));break;case"zigzag-line":u[s]||(u[s]=new l(e));break;default:s="hachure",u[s]||(u[s]=new o(e))}return u[s]}(e,P).fillPolygons(t,e)}function z(t){const e=Object.assign({},t);return e.randomizer=void 0,t.seed&&(e.seed=t.seed+1),e}function W(t){return t.randomizer||(t.randomizer=new p(t.seed||0)),t.randomizer.next()}function E(t,e,s,n=1){return s.roughness*n*(W(s)*(e-t)+t)}function G(t,e,s=1){return E(-t,t,e,s)}function $(t,e,s,n,o,a=!1){const h=a?o.disableMultiStrokeFill:o.disableMultiStroke,r=R(t,e,s,n,o,!0,!1);if(h)return r;const i=R(t,e,s,n,o,!0,!0);return r.concat(i)}function R(t,e,s,n,o,a,h){const r=Math.pow(t-s,2)+Math.pow(e-n,2),i=Math.sqrt(r);let c=1;c=i<200?1:i>500?.4:-.0016668*i+1.233334;let l=o.maxRandomnessOffset||0;l*l*100>r&&(l=i/10);const u=l/2,p=.2+.2*W(o);let f=o.bowing*o.maxRandomnessOffset*(n-e)/200,d=o.bowing*o.maxRandomnessOffset*(t-s)/200;f=G(f,o,c),d=G(d,o,c);const g=[],M=()=>G(u,o,c),k=()=>G(l,o,c),b=o.preserveVertices;return a&&(h?g.push({op:"move",data:[t+(b?0:M()),e+(b?0:M())]}):g.push({op:"move",data:[t+(b?0:G(l,o,c)),e+(b?0:G(l,o,c))]})),h?g.push({op:"bcurveTo",data:[f+t+(s-t)*p+M(),d+e+(n-e)*p+M(),f+t+2*(s-t)*p+M(),d+e+2*(n-e)*p+M(),s+(b?0:M()),n+(b?0:M())]}):g.push({op:"bcurveTo",data:[f+t+(s-t)*p+k(),d+e+(n-e)*p+k(),f+t+2*(s-t)*p+k(),d+e+2*(n-e)*p+k(),s+(b?0:k()),n+(b?0:k())]}),g}function j(t,e,s){if(!t.length)return[];const n=[];n.push([t[0][0]+G(e,s),t[0][1]+G(e,s)]),n.push([t[0][0]+G(e,s),t[0][1]+G(e,s)]);for(let o=1;o<t.length;o++)n.push([t[o][0]+G(e,s),t[o][1]+G(e,s)]),o===t.length-1&&n.push([t[o][0]+G(e,s),t[o][1]+G(e,s)]);return q(n,null,s)}function q(t,e,s){const n=t.length,o=[];if(n>3){const a=[],h=1-s.curveTightness;o.push({op:"move",data:[t[1][0],t[1][1]]});for(let e=1;e+2<n;e++){const s=t[e];a[0]=[s[0],s[1]],a[1]=[s[0]+(h*t[e+1][0]-h*t[e-1][0])/6,s[1]+(h*t[e+1][1]-h*t[e-1][1])/6],a[2]=[t[e+1][0]+(h*t[e][0]-h*t[e+2][0])/6,t[e+1][1]+(h*t[e][1]-h*t[e+2][1])/6],a[3]=[t[e+1][0],t[e+1][1]],o.push({op:"bcurveTo",data:[a[1][0],a[1][1],a[2][0],a[2][1],a[3][0],a[3][1]]})}if(e&&2===e.length){const t=s.maxRandomnessOffset;o.push({op:"lineTo",data:[e[0]+G(t,s),e[1]+G(t,s)]})}}else 3===n?(o.push({op:"move",data:[t[1][0],t[1][1]]}),o.push({op:"bcurveTo",data:[t[1][0],t[1][1],t[2][0],t[2][1],t[2][0],t[2][1]]})):2===n&&o.push(...R(t[0][0],t[0][1],t[1][0],t[1][1],s,!0,!0));return o}function F(t,e,s,n,o,a,h,r){const i=[],c=[];if(0===r.roughness){t/=4,c.push([e+n*Math.cos(-t),s+o*Math.sin(-t)]);for(let a=0;a<=2*Math.PI;a+=t){const t=[e+n*Math.cos(a),s+o*Math.sin(a)];i.push(t),c.push(t)}c.push([e+n*Math.cos(0),s+o*Math.sin(0)]),c.push([e+n*Math.cos(t),s+o*Math.sin(t)])}else{const l=G(.5,r)-Math.PI/2;c.push([G(a,r)+e+.9*n*Math.cos(l-t),G(a,r)+s+.9*o*Math.sin(l-t)]);const u=2*Math.PI+l-.01;for(let h=l;h<u;h+=t){const t=[G(a,r)+e+n*Math.cos(h),G(a,r)+s+o*Math.sin(h)];i.push(t),c.push(t)}c.push([G(a,r)+e+n*Math.cos(l+2*Math.PI+.5*h),G(a,r)+s+o*Math.sin(l+2*Math.PI+.5*h)]),c.push([G(a,r)+e+.98*n*Math.cos(l+h),G(a,r)+s+.98*o*Math.sin(l+h)]),c.push([G(a,r)+e+.9*n*Math.cos(l+.5*h),G(a,r)+s+.9*o*Math.sin(l+.5*h)])}return[c,i]}function V(t,e,s,n,o,a,h,r,i){const c=a+G(.1,i),l=[];l.push([G(r,i)+e+.9*n*Math.cos(c-t),G(r,i)+s+.9*o*Math.sin(c-t)]);for(let a=c;a<=h;a+=t)l.push([G(r,i)+e+n*Math.cos(a),G(r,i)+s+o*Math.sin(a)]);return l.push([e+n*Math.cos(h),s+o*Math.sin(h)]),l.push([e+n*Math.cos(h),s+o*Math.sin(h)]),q(l,null,i)}function Z(t,e,s,n,o,a,h,r){const i=[],c=[r.maxRandomnessOffset||1,(r.maxRandomnessOffset||1)+.3];let l=[0,0];const u=r.disableMultiStroke?1:2,p=r.preserveVertices;for(let f=0;f<u;f++)0===f?i.push({op:"move",data:[h[0],h[1]]}):i.push({op:"move",data:[h[0]+(p?0:G(c[0],r)),h[1]+(p?0:G(c[0],r))]}),l=p?[o,a]:[o+G(c[f],r),a+G(c[f],r)],i.push({op:"bcurveTo",data:[t+G(c[f],r),e+G(c[f],r),s+G(c[f],r),n+G(c[f],r),l[0],l[1]]});return i}function Q(t){return[...t]}function H(t,e=0){const s=t.length;if(s<3)throw new Error("A curve must have at least three points.");const n=[];if(3===s)n.push(Q(t[0]),Q(t[1]),Q(t[2]),Q(t[2]));else{const s=[];s.push(t[0],t[0]);for(let e=1;e<t.length;e++)s.push(t[e]),e===t.length-1&&s.push(t[e]);const o=[],a=1-e;n.push(Q(s[0]));for(let t=1;t+2<s.length;t++){const e=s[t];o[0]=[e[0],e[1]],o[1]=[e[0]+(a*s[t+1][0]-a*s[t-1][0])/6,e[1]+(a*s[t+1][1]-a*s[t-1][1])/6],o[2]=[s[t+1][0]+(a*s[t][0]-a*s[t+2][0])/6,s[t+1][1]+(a*s[t][1]-a*s[t+2][1])/6],o[3]=[s[t+1][0],s[t+1][1]],n.push(o[1],o[2],o[3])}}return n}function N(t,e){return Math.pow(t[0]-e[0],2)+Math.pow(t[1]-e[1],2)}function B(t,e,s){const n=N(e,s);if(0===n)return N(t,e);let o=((t[0]-e[0])*(s[0]-e[0])+(t[1]-e[1])*(s[1]-e[1]))/n;return o=Math.max(0,Math.min(1,o)),N(t,J(e,s,o))}function J(t,e,s){return[t[0]+(e[0]-t[0])*s,t[1]+(e[1]-t[1])*s]}function K(t,e,s,n){const o=n||[];if(function(t,e){const s=t[e+0],n=t[e+1],o=t[e+2],a=t[e+3];let h=3*n[0]-2*s[0]-a[0];h*=h;let r=3*n[1]-2*s[1]-a[1];r*=r;let i=3*o[0]-2*a[0]-s[0];i*=i;let c=3*o[1]-2*a[1]-s[1];return c*=c,h<i&&(h=i),r<c&&(r=c),h+r}(t,e)<s){const s=t[e+0];if(o.length){(a=o[o.length-1],h=s,Math.sqrt(N(a,h)))>1&&o.push(s)}else o.push(s);o.push(t[e+3])}else{const n=.5,a=t[e+0],h=t[e+1],r=t[e+2],i=t[e+3],c=J(a,h,n),l=J(h,r,n),u=J(r,i,n),p=J(c,l,n),f=J(l,u,n),d=J(p,f,n);K([a,c,p,d],0,s,o),K([d,f,u,i],0,s,o)}var a,h;return o}function U(t,e){return X(t,0,t.length,e)}function X(t,e,s,n,o){const a=o||[],h=t[e],r=t[s-1];let i=0,c=1;for(let n=e+1;n<s-1;++n){const e=B(t[n],h,r);e>i&&(i=e,c=n)}return Math.sqrt(i)>n?(X(t,e,c+1,n,a),X(t,c,s,n,a)):(a.length||a.push(h),a.push(r)),a}function Y(t,e=.15,s){const n=[],o=(t.length-1)/3;for(let s=0;s<o;s++){K(t,3*s,e,n)}return s&&s>0?X(n,0,n.length,s):n}const tt="none";class et{constructor(t){this.defaultOptions={maxRandomnessOffset:2,roughness:1,bowing:1,stroke:"#000",strokeWidth:1,curveTightness:0,curveFitting:.95,curveStepCount:9,fillStyle:"hachure",fillWeight:-1,hachureAngle:-41,hachureGap:-1,dashOffset:-1,dashGap:-1,zigzagOffset:-1,seed:0,disableMultiStroke:!1,disableMultiStrokeFill:!1,preserveVertices:!1,fillShapeRoughnessGain:.8},this.config=t||{},this.config.options&&(this.defaultOptions=this._o(this.config.options))}static newSeed(){return Math.floor(Math.random()*2**31)}_o(t){return t?Object.assign({},this.defaultOptions,t):this.defaultOptions}_d(t,e,s){return{shape:t,sets:e||[],options:s||this.defaultOptions}}line(t,e,s,n,o){const a=this._o(o);return this._d("line",[v(t,e,s,n,a)],a)}rectangle(t,e,s,n,o){const a=this._o(o),h=[],r=O(t,e,s,n,a);if(a.fill){const o=[[t,e],[t+s,e],[t+s,e+n],[t,e+n]];"solid"===a.fillStyle?h.push(I([o],a)):h.push(C([o],a))}return a.stroke!==tt&&h.push(r),this._d("rectangle",h,a)}ellipse(t,e,s,n,o){const a=this._o(o),h=[],r=T(s,n,a),i=D(t,e,a,r);if(a.fill)if("solid"===a.fillStyle){const s=D(t,e,a,r).opset;s.type="fillPath",h.push(s)}else h.push(C([i.estimatedPoints],a));return a.stroke!==tt&&h.push(i.opset),this._d("ellipse",h,a)}circle(t,e,s,n){const o=this.ellipse(t,e,s,s,n);return o.shape="circle",o}linearPath(t,e){const s=this._o(e);return this._d("linearPath",[S(t,!1,s)],s)}arc(t,e,s,n,o,a,h=!1,r){const i=this._o(r),c=[],l=A(t,e,s,n,o,a,h,!0,i);if(h&&i.fill)if("solid"===i.fillStyle){const h=Object.assign({},i);h.disableMultiStroke=!0;const r=A(t,e,s,n,o,a,!0,!1,h);r.type="fillPath",c.push(r)}else c.push(function(t,e,s,n,o,a,h){const r=t,i=e;let c=Math.abs(s/2),l=Math.abs(n/2);c+=G(.01*c,h),l+=G(.01*l,h);let u=o,p=a;for(;u<0;)u+=2*Math.PI,p+=2*Math.PI;p-u>2*Math.PI&&(u=0,p=2*Math.PI);const f=(p-u)/h.curveStepCount,d=[];for(let t=u;t<=p;t+=f)d.push([r+c*Math.cos(t),i+l*Math.sin(t)]);return d.push([r+c*Math.cos(p),i+l*Math.sin(p)]),d.push([r,i]),C([d],h)}(t,e,s,n,o,a,i));return i.stroke!==tt&&c.push(l),this._d("arc",c,i)}curve(t,e){const s=this._o(e),n=[],o=L(t,s);if(s.fill&&s.fill!==tt)if("solid"===s.fillStyle){const e=L(t,Object.assign(Object.assign({},s),{disableMultiStroke:!0,roughness:s.roughness?s.roughness+s.fillShapeRoughnessGain:0}));n.push({type:"fillPath",ops:this._mergedShape(e.ops)})}else{const e=[],o=t;if(o.length){const t="number"==typeof o[0][0]?[o]:o;for(const n of t)n.length<3?e.push(...n):3===n.length?e.push(...Y(H([n[0],n[0],n[1],n[2]]),10,(1+s.roughness)/2)):e.push(...Y(H(n),10,(1+s.roughness)/2))}e.length&&n.push(C([e],s))}return s.stroke!==tt&&n.push(o),this._d("curve",n,s)}polygon(t,e){const s=this._o(e),n=[],o=S(t,!0,s);return s.fill&&("solid"===s.fillStyle?n.push(I([t],s)):n.push(C([t],s))),s.stroke!==tt&&n.push(o),this._d("polygon",n,s)}path(t,e){const s=this._o(e),n=[];if(!t)return this._d("path",n,s);t=(t||"").replace(/\n/g," ").replace(/(-\s)/g,"-").replace("/(ss)/g"," ");const o=s.fill&&"transparent"!==s.fill&&s.fill!==tt,a=s.stroke!==tt,h=!!(s.simplification&&s.simplification<1),r=function(t,e,s){const n=m(y(b(t))),o=[];let a=[],h=[0,0],r=[];const i=()=>{r.length>=4&&a.push(...Y(r,e)),r=[]},c=()=>{i(),a.length&&(o.push(a),a=[])};for(const{key:t,data:e}of n)switch(t){case"M":c(),h=[e[0],e[1]],a.push(h);break;case"L":i(),a.push([e[0],e[1]]);break;case"C":if(!r.length){const t=a.length?a[a.length-1]:h;r.push([t[0],t[1]])}r.push([e[0],e[1]]),r.push([e[2],e[3]]),r.push([e[4],e[5]]);break;case"Z":i(),a.push([h[0],h[1]])}if(c(),!s)return o;const l=[];for(const t of o){const e=U(t,s);e.length&&l.push(e)}return l}(t,1,h?4-4*(s.simplification||1):(1+s.roughness)/2),i=_(t,s);if(o)if("solid"===s.fillStyle)if(1===r.length){const e=_(t,Object.assign(Object.assign({},s),{disableMultiStroke:!0,roughness:s.roughness?s.roughness+s.fillShapeRoughnessGain:0}));n.push({type:"fillPath",ops:this._mergedShape(e.ops)})}else n.push(I(r,s));else n.push(C(r,s));return a&&(h?r.forEach((t=>{n.push(S(t,!1,s))})):n.push(i)),this._d("path",n,s)}opsToPath(t,e){let s="";for(const n of t.ops){const t="number"==typeof e&&e>=0?n.data.map((t=>+t.toFixed(e))):n.data;switch(n.op){case"move":s+=`M${t[0]} ${t[1]} `;break;case"bcurveTo":s+=`C${t[0]} ${t[1]}, ${t[2]} ${t[3]}, ${t[4]} ${t[5]} `;break;case"lineTo":s+=`L${t[0]} ${t[1]} `}}return s.trim()}toPaths(t){const e=t.sets||[],s=t.options||this.defaultOptions,n=[];for(const t of e){let e=null;switch(t.type){case"path":e={d:this.opsToPath(t),stroke:s.stroke,strokeWidth:s.strokeWidth,fill:tt};break;case"fillPath":e={d:this.opsToPath(t),stroke:tt,strokeWidth:0,fill:s.fill||tt};break;case"fillSketch":e=this.fillSketch(t,s)}e&&n.push(e)}return n}fillSketch(t,e){let s=e.fillWeight;return s<0&&(s=e.strokeWidth/2),{d:this.opsToPath(t),stroke:e.fill||tt,strokeWidth:s,fill:tt}}_mergedShape(t){return t.filter(((t,e)=>0===e||"move"!==t.op))}}class st{constructor(t,e){this.canvas=t,this.ctx=this.canvas.getContext("2d"),this.gen=new et(e)}draw(t){const e=t.sets||[],s=t.options||this.getDefaultOptions(),n=this.ctx,o=t.options.fixedDecimalPlaceDigits;for(const a of e)switch(a.type){case"path":n.save(),n.strokeStyle="none"===s.stroke?"transparent":s.stroke,n.lineWidth=s.strokeWidth,s.strokeLineDash&&n.setLineDash(s.strokeLineDash),s.strokeLineDashOffset&&(n.lineDashOffset=s.strokeLineDashOffset),this._drawToContext(n,a,o),n.restore();break;case"fillPath":{n.save(),n.fillStyle=s.fill||"";const e="curve"===t.shape||"polygon"===t.shape||"path"===t.shape?"evenodd":"nonzero";this._drawToContext(n,a,o,e),n.restore();break}case"fillSketch":this.fillSketch(n,a,s)}}fillSketch(t,e,s){let n=s.fillWeight;n<0&&(n=s.strokeWidth/2),t.save(),s.fillLineDash&&t.setLineDash(s.fillLineDash),s.fillLineDashOffset&&(t.lineDashOffset=s.fillLineDashOffset),t.strokeStyle=s.fill||"",t.lineWidth=n,this._drawToContext(t,e,s.fixedDecimalPlaceDigits),t.restore()}_drawToContext(t,e,s,n="nonzero"){t.beginPath();for(const n of e.ops){const e="number"==typeof s&&s>=0?n.data.map((t=>+t.toFixed(s))):n.data;switch(n.op){case"move":t.moveTo(e[0],e[1]);break;case"bcurveTo":t.bezierCurveTo(e[0],e[1],e[2],e[3],e[4],e[5]);break;case"lineTo":t.lineTo(e[0],e[1])}}"fillPath"===e.type?t.fill(n):t.stroke()}get generator(){return this.gen}getDefaultOptions(){return this.gen.defaultOptions}line(t,e,s,n,o){const a=this.gen.line(t,e,s,n,o);return this.draw(a),a}rectangle(t,e,s,n,o){const a=this.gen.rectangle(t,e,s,n,o);return this.draw(a),a}ellipse(t,e,s,n,o){const a=this.gen.ellipse(t,e,s,n,o);return this.draw(a),a}circle(t,e,s,n){const o=this.gen.circle(t,e,s,n);return this.draw(o),o}linearPath(t,e){const s=this.gen.linearPath(t,e);return this.draw(s),s}polygon(t,e){const s=this.gen.polygon(t,e);return this.draw(s),s}arc(t,e,s,n,o,a,h=!1,r){const i=this.gen.arc(t,e,s,n,o,a,h,r);return this.draw(i),i}curve(t,e){const s=this.gen.curve(t,e);return this.draw(s),s}path(t,e){const s=this.gen.path(t,e);return this.draw(s),s}}const nt="http://www.w3.org/2000/svg";class ot{constructor(t,e){this.svg=t,this.gen=new et(e)}draw(t){const e=t.sets||[],s=t.options||this.getDefaultOptions(),n=this.svg.ownerDocument||window.document,o=n.createElementNS(nt,"g"),a=t.options.fixedDecimalPlaceDigits;for(const h of e){let e=null;switch(h.type){case"path":e=n.createElementNS(nt,"path"),e.setAttribute("d",this.opsToPath(h,a)),e.setAttribute("stroke",s.stroke),e.setAttribute("stroke-width",s.strokeWidth+""),e.setAttribute("fill","none"),s.strokeLineDash&&e.setAttribute("stroke-dasharray",s.strokeLineDash.join(" ").trim()),s.strokeLineDashOffset&&e.setAttribute("stroke-dashoffset",`${s.strokeLineDashOffset}`);break;case"fillPath":e=n.createElementNS(nt,"path"),e.setAttribute("d",this.opsToPath(h,a)),e.setAttribute("stroke","none"),e.setAttribute("stroke-width","0"),e.setAttribute("fill",s.fill||""),"curve"!==t.shape&&"polygon"!==t.shape||e.setAttribute("fill-rule","evenodd");break;case"fillSketch":e=this.fillSketch(n,h,s)}e&&o.appendChild(e)}return o}fillSketch(t,e,s){let n=s.fillWeight;n<0&&(n=s.strokeWidth/2);const o=t.createElementNS(nt,"path");return o.setAttribute("d",this.opsToPath(e,s.fixedDecimalPlaceDigits)),o.setAttribute("stroke",s.fill||""),o.setAttribute("stroke-width",n+""),o.setAttribute("fill","none"),s.fillLineDash&&o.setAttribute("stroke-dasharray",s.fillLineDash.join(" ").trim()),s.fillLineDashOffset&&o.setAttribute("stroke-dashoffset",`${s.fillLineDashOffset}`),o}get generator(){return this.gen}getDefaultOptions(){return this.gen.defaultOptions}opsToPath(t,e){return this.gen.opsToPath(t,e)}line(t,e,s,n,o){const a=this.gen.line(t,e,s,n,o);return this.draw(a)}rectangle(t,e,s,n,o){const a=this.gen.rectangle(t,e,s,n,o);return this.draw(a)}ellipse(t,e,s,n,o){const a=this.gen.ellipse(t,e,s,n,o);return this.draw(a)}circle(t,e,s,n){const o=this.gen.circle(t,e,s,n);return this.draw(o)}linearPath(t,e){const s=this.gen.linearPath(t,e);return this.draw(s)}polygon(t,e){const s=this.gen.polygon(t,e);return this.draw(s)}arc(t,e,s,n,o,a,h=!1,r){const i=this.gen.arc(t,e,s,n,o,a,h,r);return this.draw(i)}curve(t,e){const s=this.gen.curve(t,e);return this.draw(s)}path(t,e){const s=this.gen.path(t,e);return this.draw(s)}}return{canvas:(t,e)=>new st(t,e),svg:(t,e)=>new ot(t,e),generator:t=>new et(t),newSeed:()=>et.newSeed()}}();
+</script>
+<script>
+/* Hand-drawn rendering: every illustration is redrawn as ink lines over watercolour washes (rough.js for the pen, SVG filters for paper and pigment). */
+(() => {
+  if (!window.rough) return;
+  document.documentElement.classList.add("skp");
+  const NS = "http://www.w3.org/2000/svg";
+  const INK = [33, 47, 53];
+  const SKIP = "defs,pattern,clipPath,mask,symbol,marker,filter";
+  let fid = 0;
+
+  const rgb = c => { const m = /rgba?\(([^)]+)\)/.exec(c || ""); if (!m) return null; const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return {r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1}; };
+  const lum = c => (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255;
+  const mix = (c, t, k) => `rgb(${Math.round(c.r + (t[0] - c.r) * k)},${Math.round(c.g + (t[1] - c.g) * k)},${Math.round(c.b + (t[2] - c.b) * k)})`;
+  const paint = (v, attr) => {
+    if (!v || v === "none") return null;
+    if (v.includes("url(")) { const m = /#([\w-]+)/.exec(attr && attr.includes("url(") ? attr : v); return m ? {url: `url(#${m[1]})`} : null; }
+    const c = rgb(v); if (!c || c.a === 0) return null; return {c, s: v};
+  };
+  const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) % 2147483646 + 1; };
+
+  const filterMarkup = (id, k, seed, deckle) => `
+<filter id="${id}" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="${(0.05 / k).toFixed(4)}" numOctaves="2" seed="${seed}" result="w"/>
+  <feDisplacementMap in="SourceGraphic" in2="w" scale="${(2.4 * k).toFixed(2)}" xChannelSelector="R" yChannelSelector="G" result="d"/>
+  <feTurbulence type="fractalNoise" baseFrequency="${(0.016 / k).toFixed(4)}" numOctaves="3" seed="${seed + 7}" result="m"/>
+  <feColorMatrix in="m" type="matrix" values="0 0 0 .26 .8  0 0 0 .26 .8  0 0 0 .26 .8  0 0 0 0 1" result="mg"/>
+  <feTurbulence type="fractalNoise" baseFrequency="${(0.8 / k).toFixed(3)}" numOctaves="2" seed="${seed + 3}" result="g"/>
+  <feColorMatrix in="g" type="matrix" values="0 0 0 .8 .62  0 0 0 .8 .62  0 0 0 .8 .62  0 0 0 0 1" result="gg"/>
+  <feBlend in="mg" in2="gg" mode="multiply" result="tx"/>
+  <feBlend in="d" in2="tx" mode="multiply" result="dm"/>
+  <feComposite in="dm" in2="d" operator="in" result="art"/>${deckle ? `
+  <feFlood flood-color="#000" result="f"/>
+  <feTurbulence type="fractalNoise" baseFrequency="${(0.03 / k).toFixed(4)}" numOctaves="3" seed="${seed + 11}" result="e"/>
+  <feComposite in="f" in2="SourceAlpha" operator="in" result="fa"/>
+  <feMorphology in="fa" operator="erode" radius="${(9 * k).toFixed(1)}" result="fe"/>
+  <feDisplacementMap in="fe" in2="e" scale="${(22 * k).toFixed(1)}" xChannelSelector="R" yChannelSelector="B" result="md"/>
+  <feGaussianBlur in="md" stdDeviation="${(0.8 * k).toFixed(2)}" result="mask"/>
+  <feComposite in="art" in2="mask" operator="in"/>` : ""}
+</filter>`;
+
+  function rr(x, y, w, h, rx, ry) {
+    rx = Math.min(rx, w / 2); ry = Math.min(ry || rx, h / 2);
+    return `M${x + rx} ${y}H${x + w - rx}A${rx} ${ry} 0 0 1 ${x + w} ${y + ry}V${y + h - ry}A${rx} ${ry} 0 0 1 ${x + w - rx} ${y + h}H${x + rx}A${rx} ${ry} 0 0 1 ${x} ${y + h - ry}V${y + ry}A${rx} ${ry} 0 0 1 ${x + rx} ${y}Z`;
+  }
+  const num = (el, a) => parseFloat(el.getAttribute(a)) || 0;
+  const pts = el => (el.getAttribute("points") || "").trim().split(/[\s,]+/).map(Number).reduce((a, v, i) => (i % 2 ? a[a.length - 1].push(v) : a.push([v]), a), []);
+
+  function draw(rc, el, o) {
+    switch (el.tagName) {
+      case "rect": {
+        const x = num(el, "x"), y = num(el, "y"), w = num(el, "width"), h = num(el, "height"), rx = num(el, "rx"), ry = num(el, "ry");
+        if (w <= 0 || h <= 0) return null;
+        return rx || ry ? rc.path(rr(x, y, w, h, rx || ry, ry || rx), o) : rc.rectangle(x, y, w, h, o);
+      }
+      case "circle": return rc.circle(num(el, "cx"), num(el, "cy"), num(el, "r") * 2, o);
+      case "ellipse": return rc.ellipse(num(el, "cx"), num(el, "cy"), num(el, "rx") * 2, num(el, "ry") * 2, o);
+      case "line": return rc.line(num(el, "x1"), num(el, "y1"), num(el, "x2"), num(el, "y2"), o);
+      case "polyline": return rc.linearPath(pts(el), o);
+      case "polygon": return rc.polygon(pts(el), o);
+      case "path": return el.getAttribute("d") ? rc.path(el.getAttribute("d"), o) : null;
+    }
+    return null;
+  }
+
+  const COPY = ["transform", "clip-path", "mask", "class", "stroke-dasharray", "stroke-linecap", "stroke-linejoin", "fill-rule", "style"];
+
+  function sketch(svg) {
+    if (svg.dataset.sk) return;
+    const vb = svg.viewBox && svg.viewBox.baseVal;
+    const W = vb && vb.width ? vb.width : 400, H = vb && vb.height ? vb.height : 280;
+    const k = W / 400, deckle = svg.hasAttribute("data-deckle");
+    const rc = rough.svg(svg);
+    const base = hash((svg.getAttribute("aria-label") || svg.id || "") + W);
+    const id = "skf" + (++fid);
+    let defs = svg.querySelector(":scope > defs");
+    if (!defs) { defs = document.createElementNS(NS, "defs"); svg.prepend(defs); }
+    defs.insertAdjacentHTML("beforeend", filterMarkup(id, k, base % 900 + 1, deckle));
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("filter", `url(#${id})`);
+    [...svg.childNodes].forEach(n => { if (!(n.nodeType === 1 && /^(defs|title|desc)$/.test(n.tagName))) g.appendChild(n); });
+    if (deckle) {
+      defs.insertAdjacentHTML("beforeend", `<filter id="${id}p" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="${(0.9 / k).toFixed(3)}" numOctaves="2" seed="${base % 97}"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .47  0 0 0 0 .32  0 0 0 -1.1 .62"/><feComposite in2="SourceGraphic" operator="in" result="n"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="n"/></feMerge></filter>`);
+      const paper = document.createElementNS(NS, "rect");
+      const x0 = vb ? vb.x : 0, y0 = vb ? vb.y : 0;
+      [["x", x0], ["y", y0], ["width", W], ["height", H], ["fill", "#f6f0dd"], ["filter", `url(#${id}p)`]].forEach(([a, v]) => paper.setAttribute(a, v));
+      svg.appendChild(paper);
+    }
+    svg.appendChild(g);
+    svg.classList.add("hd");
+
+    const els = [...g.querySelectorAll("rect,circle,ellipse,line,polyline,polygon,path")].filter(el => !el.closest(SKIP));
+    els.forEach((el, i) => {
+      try {
+        const cs = getComputedStyle(el);
+        if (cs.display === "none") return;
+        const bb = el.getBBox();
+        const lo = Math.min(bb.width, bb.height), hi = Math.max(bb.width, bb.height);
+        const isLine = /^(line|polyline)$/.test(el.tagName);
+        const fill = isLine ? null : paint(cs.fill, el.getAttribute("fill"));
+        const stroke = paint(cs.stroke, el.getAttribute("stroke"));
+        const sw = parseFloat(cs.strokeWidth) || 0;
+        const bg = bb.width >= W * 0.94 && bb.height >= H * 0.5;
+        const grad = fill && fill.url && /gradient/i.test((svg.querySelector(fill.url.slice(4, -1)) || document.querySelector(fill.url.slice(4, -1)) || {}).tagName || "");
+        const faint = parseFloat(cs.opacity) < 0.5 || parseFloat(cs.fillOpacity) < 0.5;
+        const seed = (base + i * 7919) % 2147483646 + 1;
+        const size = isLine || (!fill && stroke) ? hi : lo;
+        const rough_ = Math.max(0.3, Math.min(1.25, size / (22 * k)));
+        const o = {seed, roughness: rough_, bowing: 0.9, maxRandomnessOffset: 1.7 * k, curveStepCount: 11, preserveVertices: false};
+        if (fill) { o.fill = fill.url || fill.s; o.fillStyle = "solid"; }
+        let ink = null, iw = 0;
+        if (stroke && sw > 0) { ink = stroke.url || stroke.s; iw = sw; }
+        else if (grad || faint) { /* glows and gradients stay soft */ }
+        else if (fill && !bg && !fill.url && lo >= 3.2 * k && hi >= 6 * k) { ink = mix(fill.c, INK, 0.74); iw = (lo > 30 * k ? 1.15 : 0.85) * k; }
+        else if (fill && fill.url && !bg && lo >= 6 * k) { ink = `rgb(${INK})`; iw = 0.8 * k; }
+        if (ink) { o.stroke = ink; o.strokeWidth = iw; if (lo < 7 * k && !isLine) o.disableMultiStroke = true; }
+        else { o.stroke = "none"; o.strokeWidth = 0; }
+        if (!o.fill && !ink) return;
+        if (bg && deckle && fill && fill.c && lum(fill.c) > 0.72) o.fill = mix(fill.c, [246, 240, 221], 0.55);
+        const node = draw(rc, el, o);
+        if (!node) return;
+        COPY.forEach(a => { if (el.hasAttribute(a)) node.setAttribute(a, el.getAttribute(a)); });
+        const op = parseFloat(cs.opacity); if (op < 1) node.setAttribute("opacity", op);
+        const fo = parseFloat(cs.fillOpacity); if (fo < 1) node.setAttribute("fill-opacity", fo);
+        const so = parseFloat(cs.strokeOpacity); if (so < 1) node.setAttribute("stroke-opacity", so);
+        if (fill && fill.c && fill.c.a < 1) node.setAttribute("fill-opacity", fill.c.a * (fo < 1 ? fo : 1));
+        if (el.id) node.id = el.id;
+        el.replaceWith(node);
+        /* pen hatching on shaded faces */
+        if (fill && fill.c && !bg && !faint && lum(fill.c) < 0.5 && lo >= 12 * k && bb.width * bb.height >= 500 * k * k) {
+          const h = draw(rc, Object.assign(el.cloneNode(), {}), {seed: seed + 1, roughness: 0.7, fill: mix(fill.c, INK, 0.85), fillStyle: "hachure", hachureAngle: -48, hachureGap: 4.2 * k, fillWeight: 0.55 * k, stroke: "none", strokeWidth: 0});
+          if (h) { ["transform", "clip-path"].forEach(a => { if (node.hasAttribute(a)) h.setAttribute(a, node.getAttribute(a)); }); h.setAttribute("opacity", 0.32 * (op < 1 ? op : 1)); node.after(h); }
+        }
+      } catch (e) { /* leave the original shape */ }
+    });
+    svg.dataset.sk = "1";
+  }
+
+  const all = () => [...document.querySelectorAll("svg[viewBox]")].filter(s => !s.closest(".logo") && !s.classList.contains("logo") && !s.closest("[data-nosketch]"));
+  const queue = all();
+  const run = () => { const t = performance.now(); while (queue.length && performance.now() - t < 40) { const s = queue.shift(); try { sketch(s); } catch (e) { s.classList.add("hd"); } } if (queue.length) requestAnimationFrame(run); else document.documentElement.classList.remove("skp"); };
+  setTimeout(() => document.documentElement.classList.remove("skp"), 6000);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run); else run();
+  window.__sketchDone = () => queue.length === 0;
+})();
+</script>
+<!--/sk-->
 </body>
 </html>

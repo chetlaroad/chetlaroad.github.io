@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 145" fill="none" stroke="#6F9F9C" stroke-linecap="round" stroke-linejoin="round">
+<defs><filter id="hd" x="-2%" y="-8%" width="104%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4" result="n1"/><feDisplacementMap in="SourceGraphic" in2="n1" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="a"/><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="2" seed="9" result="n2"/><feDisplacementMap in="SourceGraphic" in2="n2" scale="3.2" xChannelSelector="G" yChannelSelector="R" result="b"/><feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode in="b2"/><feMergeNode in="a"/></feMerge></filter></defs><g filter="url(#hd)">
 <circle fill="#E1A36F" stroke="none" cx="460" cy="69" r="45"/>
 <path stroke-width="0.6" fill="#f2ead0" d="M0 103V86.65h4v-3h7v3h5V103"/>
 <path stroke-width="0.6" fill="#f2ead0" d="M5 103V91.9h4v-3h7v3h5V103"/>
@@ -341,4 +342,5 @@
 <path stroke-width="1.4" d="M-7 -2Q-3 -2 0 2Q2 -3 7 -4"/></g>
 <g transform="translate(179 14) scale(0.45)">
 <path stroke-width="1.4" d="M-7 -2Q-3 -2 0 2Q2 -3 7 -4"/></g>
+</g>
 </svg>
