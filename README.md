@@ -1,6 +1,6 @@
-# 7/2 Chetla Road — sale website
+# 7/2 Chetla Road — sale website (GitHub Pages copy)
 
-A single-page website for the sale of 7/2 Chetla Road, Kolkata 700027.
+A single-page website for the sale of 7/2 Chetla Road, Kolkata 700027. This is the same page as https://chetlaroad.in/ (updated 20 December 2026), set up to run on GitHub Pages at https://chetlaroad.github.io/.
 
 ## Files
 
@@ -15,43 +15,25 @@ A single-page website for the sale of 7/2 Chetla Road, Kolkata 700027.
 | `favicon.svg` | The arched-door logo, shown in the browser tab |
 | `README.md` | These instructions (not shown on the site) |
 
-Fonts (Manrope, Noto Sans Bengali for the Bengali text, and Kalam for the handwritten labels) load from Google Fonts. The hand-drawn look of the drawings is made in the page itself by the rough.js library, which is included inside `index.html`, so nothing else needs uploading.
+Fonts (Manrope, Noto Sans Bengali and Kalam) load from Google Fonts. Everything else is inside `index.html`.
 
-## Put it on GitHub Pages
+## Updating chetlaroad.github.io
 
-1. Sign in at github.com and click **New repository**. Give it a name, for example `chetla-road`. On a free GitHub account the repository must be **Public** for GitHub Pages to work.
-2. In the new repository, click **Add file → Upload files**, drag in all the files in this folder, and click **Commit changes**. Keep the files at the top level, not inside a folder.
-3. Go to **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose the branch **main** and the folder **/ (root)**, and click **Save**.
-4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/chetla-road/` (with your own username and repository name). The address also appears at the top of the Pages settings.
+1. Sign in at github.com and open the repository that serves chetlaroad.github.io.
+2. Click **Add file → Upload files**, drag in all the files in this folder, and click **Commit changes**. Keep them at the top level, not inside a folder. Files with the same names are replaced.
+3. Keep `google50652be44f8f385a.html` (it proves ownership to Google Search Console). The older `site.css`, `site.js`, `plan.svg`, `hero.webp`, `og-image.webp` and `fonts` folder are not used by this version and can be deleted.
+4. The site updates within a minute or two. If you still see the old page, reload it with Shift held down.
 
-## After it is live
+To start a new GitHub site instead: create a **Public** repository, upload these files, then in **Settings → Pages** set **Source** to **Deploy from a branch**, branch **main**, folder **/ (root)**, and click **Save**.
 
-**Link previews.** This copy is already set up for https://chetlaroad.github.io/. If the address ever changes, WhatsApp and Facebook need the full address of the preview picture. In `index.html`, change
+## How this copy relates to chetlaroad.in
 
-```html
-<meta property="og:image" content="og-image.jpg">
-```
+The page tells search engines that https://chetlaroad.in/ is the main address (`<link rel="canonical" href="https://chetlaroad.in/">`). Google then shows chetlaroad.in in its results rather than two competing copies. The GitHub address still works for anyone you send it to.
 
-to the full address, for example
-
-```html
-<meta property="og:image" content="https://YOUR-USERNAME.github.io/chetla-road/og-image.jpg">
-```
-
-**Your own domain (optional).** If you buy a domain such as `72chetlaroad.in`, add it under **Settings → Pages → Custom domain** and follow GitHub's instructions for the DNS records.
-
-**Keeping it out of Google (optional).** A GitHub Pages site can be opened by anyone with the link and may be found by search engines. To keep it to the people you send it to, add this line inside `<head>` in `index.html`:
-
-```html
-<meta name="robots" content="noindex">
-```
+If you would rather this copy stood on its own, change that line in `index.html` to `https://chetlaroad.github.io/`, and do the same in the `og:url` line.
 
 ## The enquiry form
 
-The form writes the buyer's message and opens their own email app, addressed to **ayobi.bru@gmail.com**, with the subject "Expression of interest: 7/2 Chetla Road". The buyer presses send in their email app. If their device has no email app set up, they can copy the message and email it to the address shown on the page.
+GitHub Pages cannot send email, so on this copy the form writes the buyer's message and opens their own email app, addressed to **ayobi.bru@gmail.com**, with the subject "Expression of interest: 7/2 Chetla Road". The buyer presses send there. If their device has no email app set up, they can copy the message and email it themselves. (On chetlaroad.in the form sends the message directly.)
 
-To change the address, search `index.html` for `ayobi.bru@gmail.com` and replace every occurrence, including the line `const EMAIL = "ayobi.bru@gmail.com";` near the end of the file.
-
-## Updating the live site at chetlaroad.github.io
-
-Upload all the files in this folder over the ones already in the repository (**Add file → Upload files**, then **Commit changes**). Keep `google50652be44f8f385a.html` (it proves ownership to Google Search Console) and the sitemap files. The older `site.css`, `site.js`, `plan.svg`, `hero.webp`, `og-image.webp` and `fonts` folder are not used by this version and can stay or be deleted.
+To change the address, search `index.html` for `ayobi.bru@gmail.com` and replace every occurrence, including `const EMAIL = "ayobi.bru@gmail.com";` near the end of the file.
